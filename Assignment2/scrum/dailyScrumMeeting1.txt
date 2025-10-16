@@ -2,13 +2,13 @@
 Member name:      email:     utorid:   
 
 Oct 15,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: N/A
+	What I will do today: N/A
+	Obstacles I face: N/A
 
 Oct 16,2025
-	What I did yesterday:
-	What I will do today:
+	What I did yesterday: N/A
+	What I will do today: complete sprintBacklog1.txt bug 001
 	Obstacles I face:
 
 Oct 17,2025
