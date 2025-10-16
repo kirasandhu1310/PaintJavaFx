@@ -1,1 +1,4 @@
-member1: chenq235 Allan wifix2#9935
+member1: chenq235 Allan Chen alla.chen@mail.utoronto.ca
+member2: miamahin Mahin Mia mahin.mia@mail.utoronto.ca
+member3: kaushi95 Shaurya Kaushik shaurya.kaushik@mail.utoronto.ca
+member4: sandh610 Kira Sandhu kira.sandhu@mail.utoronto.ca
