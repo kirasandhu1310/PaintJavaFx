@@ -1,15 +1,15 @@
 # Fill in, commit and push each day.
-Member name:      email:     utorid:   
+Member name: Mahin Mia     email: mahin.mia@mail.utoronto.ca    utorid: miamahin
 
 Oct 15,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: N/A as Lab was on the 16th
+	What I will do today: N/A as Lab was on the 16th
+	Obstacles I face: N/A as Lab was on the 16th
 
 Oct 16,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: N/A as Lab was on the 16th
+	What I will do today: Make a group, setup communication and finish BUG1.002
+	Obstacles I face: Not understanding the question as it had seemed like the BUG was already implemented
 
 Oct 17,2025
 	What I did yesterday:
