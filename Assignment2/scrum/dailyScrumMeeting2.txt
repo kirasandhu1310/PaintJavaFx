@@ -12,8 +12,8 @@ Oct 16,2025
 	Obstacles I face: Not understanding the question as it had seemed like the BUG was already implemented
 
 Oct 17,2025
-	What I did yesterday:
-	What I will do today:
+	What I did yesterday: Made a group, Made a GC for communication and finished implementing BUG1.002
+	What I will do today: Will finish BUG1.006 and will start US1.002 (Will also attempt to complete US1.002)
 	Obstacles I face:
 
 Oct 18,2025
