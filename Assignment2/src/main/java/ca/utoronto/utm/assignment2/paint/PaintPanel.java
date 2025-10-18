@@ -14,7 +14,7 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
     private String mode="Circle";
     private PaintModel model;
 
-    public Circle circle; // This is VERY UGLY, should somehow fix this!!
+    private Point pendingCentre = null; // Memory for remembering where the user clicked first
 
     public PaintPanel(PaintModel model) {
         super(300, 300);
@@ -26,6 +26,8 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
         this.addEventHandler(MouseEvent.MOUSE_MOVED, this);
         this.addEventHandler(MouseEvent.MOUSE_CLICKED, this);
         this.addEventHandler(MouseEvent.MOUSE_DRAGGED, this);
+
+        redraw(); // Ensures that the canvas is cleared and painted white from the start
     }
     /**
      *  Controller aspect of this
@@ -47,21 +49,25 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
             case "Circle":
                 if(mouseEventType.equals(MouseEvent.MOUSE_PRESSED)) {
                     System.out.println("Started Circle");
-                     Point centre = new Point(mouseEvent.getX(), mouseEvent.getY());
-                        this.circle=new Circle(centre, 0);
+                    pendingCentre = new Point(mouseEvent.getX(), mouseEvent.getY());
+
                 } else if (mouseEventType.equals(MouseEvent.MOUSE_DRAGGED)) {
 
                 } else if (mouseEventType.equals(MouseEvent.MOUSE_MOVED)) {
 
                 } else if (mouseEventType.equals(MouseEvent.MOUSE_RELEASED)) {
-                    if(this.circle!=null){
-                                // Problematic notion of radius and centre!!
-                                double radius = Math.abs(this.circle.getCentre().x-mouseEvent.getX());
-                                this.circle.setRadius(radius);
-                                this.model.addCircle(this.circle);
-                                System.out.println("Added Circle");
-                                this.circle=null;
+                    // Releasing defines radius
+                    if (pendingCentre != null) {
+                        double dx = mouseEvent.getX() - pendingCentre.x;
+                        double dy = mouseEvent.getY() - pendingCentre.y;
+                        double r = Math.sqrt(dx * dx + dy * dy);
+                        if (r > 0) {
+                            Circle c = new Circle(pendingCentre, (int) Math.round(r));
+                            this.model.addCircle(c);
+                            System.out.println("Added Circle");
                         }
+                        pendingCentre = null;
+                    }
                 }
 
                 break;
@@ -79,27 +85,38 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
     @Override
     public void update(Observable o, Object arg) {
 
-                GraphicsContext g2d = this.getGraphicsContext2D();
-                g2d.clearRect(0, 0, this.getWidth(), this.getHeight());
-                // Draw Lines
-                ArrayList<Point> points = this.model.getPoints();
+                redraw();
+    }
 
-                g2d.setFill(Color.RED);
-                for(int i=0;i<points.size()-1; i++){
-                        Point p1=points.get(i);
-                        Point p2=points.get(i+1);
-                        g2d.strokeLine(p1.x,p1.y,p2.x,p2.y);
-                }
+    /**
+     * Repaints the entire canvas using the current state of the model as reference
+     * This method has been seperated from update() so that update() can decide when to repaint
+     * Meanwhile redraw() handles how the actual drawing will be done
+     *
+     * @author Mahin Mia
+     */
+    private void redraw() {
+        GraphicsContext g2d = this.getGraphicsContext2D();
+        g2d.clearRect(0, 0, this.getWidth(), this.getHeight());
+        // Draw Lines
+        ArrayList<Point> points = this.model.getPoints();
 
-                // Draw Circles
-                ArrayList<Circle> circles = this.model.getCircles();
+        g2d.setFill(Color.RED);
+        for(int i=0;i<points.size()-1; i++){
+            Point p1=points.get(i);
+            Point p2=points.get(i+1);
+            g2d.strokeLine(p1.x,p1.y,p2.x,p2.y);
+        }
 
-                g2d.setFill(Color.GREEN);
-                for(Circle c: this.model.getCircles()){
-                        double x = c.getCentre().x;
-                        double y = c.getCentre().y;
-                        double radius = c.getRadius();
-                        g2d.fillOval(x, y, radius, radius);
-                }
+        // Draw Circles
+        ArrayList<Circle> circles = this.model.getCircles();
+
+        g2d.setFill(Color.GREEN);
+        for(Circle c : circles){
+            double x = c.getCentre().x;
+            double y = c.getCentre().y;
+            double radius = c.getRadius();
+            g2d.fillOval(x - radius, y - radius, 2 * radius, 2 * radius);
+        }
     }
 }
