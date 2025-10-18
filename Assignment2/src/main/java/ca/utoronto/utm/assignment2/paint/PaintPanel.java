@@ -74,8 +74,13 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
             case "Rectangle": break;
             case "Square": break;
             case "Squiggle":
-                if (mouseEventType.equals(MouseEvent.MOUSE_DRAGGED)) {
-                    this.model.addPoint(new Point(mouseEvent.getX(), mouseEvent.getY()));
+                if (mouseEventType.equals(MouseEvent.MOUSE_PRESSED)) {
+                    this.model.startSquiggle();
+                    this.model.addPointToCurrent(new Point(mouseEvent.getX(), mouseEvent.getY()));
+                } else if (mouseEventType.equals(MouseEvent.MOUSE_DRAGGED)) {
+                    this.model.addPointToCurrent(new Point(mouseEvent.getX(), mouseEvent.getY()));
+                } else if (mouseEventType.equals(MouseEvent.MOUSE_RELEASED)) {
+                    this.model.endCurrentSquiggle();
                 }
                 break;
             case "Polyline": break;
@@ -117,6 +122,27 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
             double y = c.getCentre().y;
             double radius = c.getRadius();
             g2d.fillOval(x - radius, y - radius, 2 * radius, 2 * radius);
+        }
+
+        // Draw all completed squiggles
+        g2d.setStroke(Color.RED);
+        for (ArrayList<Point> squiggle : this.model.getSquiggles()) {
+            for (int i = 0; i < squiggle.size() - 1; i++) {
+                Point p1 = squiggle.get(i);
+                Point p2 = squiggle.get(i + 1);
+                g2d.strokeLine(p1.x, p1.y, p2.x, p2.y);
+            }
+        }
+
+        // Draw the current squiggle (in-progress)
+        ArrayList<Point> current = this.model.getCurrentSquiggle();
+        if (current != null) {
+            for (int i = 0; i < current.size() - 1; i++) {
+                Point p1 = current.get(i);
+                Point p2 = current.get(i + 1);
+                g2d.strokeLine(p1.x, p1.y, p2.x, p2.y);
+            }
+
         }
     }
 }
