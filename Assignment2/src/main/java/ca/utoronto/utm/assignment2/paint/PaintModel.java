@@ -4,8 +4,10 @@ import java.util.ArrayList;
 import java.util.Observable;
 
 public class PaintModel extends Observable {
-        private ArrayList<Point> points=new ArrayList<Point>();
-        private ArrayList<Circle> circles=new ArrayList<Circle>();
+        private ArrayList<Point> points = new ArrayList<Point>();
+        private ArrayList<Circle> circles = new ArrayList<Circle>();
+        private ArrayList<ArrayList<Point>> squiggles = new ArrayList<>();
+        private ArrayList<Point> currentSquiggle = null;
 
 
         public void addPoint(Point p){
@@ -25,4 +27,35 @@ public class PaintModel extends Observable {
         public ArrayList<Circle> getCircles(){
                 return circles;
         }
+
+        // Call when mouse is pressed
+        public void startSquiggle(){
+            currentSquiggle = new ArrayList<>();
+            squiggles.add(currentSquiggle);
+            this.setChanged();
+            this.notifyObservers();
+        }
+        // when mouse is dragged
+        public void addPointToCurrent(Point p){
+            if(currentSquiggle != null){
+                currentSquiggle.add(p);
+                this.setChanged();
+                this.notifyObservers();
+            }
+        }
+        // when mouse is released
+        public void endCurrentSquiggle(){
+            currentSquiggle = null;
+            this.setChanged();
+            this.notifyObservers();
+        }
+        // get method squiggle
+        public ArrayList<ArrayList<Point>> getSquiggles() {
+            return squiggles;
+        }
+        // get method currentSquiggle
+        public ArrayList<Point> getCurrentSquiggle() {
+            return currentSquiggle;
+        }
+
 }
