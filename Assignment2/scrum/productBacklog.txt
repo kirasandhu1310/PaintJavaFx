@@ -158,10 +158,10 @@ ISSUE    : Having a list of different types of drawable things in the
            here.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG BUG1.005 : sandh610 : Started
+TYPE     : BUG BUG1.005 : sandh610 : Completed
 NAME     : Squiggle is broken
 PRIORITY : 1
-ESTIMATE : 4 hours   ACTUAL :
+ESTIMATE : 4 hours   ACTUAL : 1.5 hrs
 ISSUE    : Squiggles are connected to each other by a straight line. Each drag
 		   of the mouse should be a separate squiggle. Possibly
            the issue is with the representation of the squiggles in the Model.

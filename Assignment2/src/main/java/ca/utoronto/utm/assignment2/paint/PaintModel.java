@@ -9,7 +9,6 @@ public class PaintModel extends Observable {
     private ArrayList<ArrayList<Point>> squiggles = new ArrayList<>();
     private ArrayList<Point> currentSquiggle = null;
 
-
     public void addPoint(Point p){
         this.points.add(p);
         this.setChanged();

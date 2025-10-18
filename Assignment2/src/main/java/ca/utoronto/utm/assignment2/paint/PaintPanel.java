@@ -90,7 +90,7 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
     @Override
     public void update(Observable o, Object arg) {
 
-                redraw();
+        redraw();
     }
 
     /**
