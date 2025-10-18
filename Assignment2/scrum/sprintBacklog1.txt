@@ -31,10 +31,10 @@ ISSUE    : Squiggles are connected to each other by a straight line. Each drag
            the issue is with the representation of the squiggles in the Model.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG BUG1.006 : miamahin : Started
+TYPE     : BUG BUG1.006 : miamahin : Completed
 NAME     : Circle drawing is broken
 PRIORITY : 1
-ESTIMATE : 1.5 hours    ACTUAL :
+ESTIMATE : 1.5 hours    ACTUAL : 2.5 hours
 ISSUE    : The first click should specify the center of the circle, with
            a drag for the radius. This is not the case in the current
            implementation.

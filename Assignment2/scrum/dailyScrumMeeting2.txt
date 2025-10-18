@@ -14,7 +14,7 @@ Oct 16,2025
 Oct 17,2025
 	What I did yesterday: Made a group, Made a GC for communication and finished implementing BUG1.002
 	What I will do today: Will finish implementing BUG1.006
-	Obstacles I face:
+	Obstacles I face: Time management and not being able to repaint the entire model
 
 Oct 18,2025
 	What I did yesterday:
