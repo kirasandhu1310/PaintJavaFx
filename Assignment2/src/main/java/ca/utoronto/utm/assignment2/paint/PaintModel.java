@@ -6,6 +6,7 @@ import java.util.Observable;
 public class PaintModel extends Observable {
     private ArrayList<Point> points = new ArrayList<Point>();
     private ArrayList<Circle> circles = new ArrayList<Circle>();
+    private ArrayList<Rectangle> rectangles = new ArrayList<>();
     private ArrayList<ArrayList<Point>> squiggles = new ArrayList<>();
     private ArrayList<Point> currentSquiggle = null;
 
@@ -56,5 +57,14 @@ public class PaintModel extends Observable {
     public ArrayList<Point> getCurrentSquiggle() {
         return currentSquiggle;
     }
+
+    public void addRectangle(Rectangle rectangle){
+        this.rectangles.add(rectangle);
+        this.setChanged();
+        this.notifyObservers();
+     }
+     public ArrayList<Rectangle> getRectangles(){
+        return this.rectangles;
+     }
 
 }

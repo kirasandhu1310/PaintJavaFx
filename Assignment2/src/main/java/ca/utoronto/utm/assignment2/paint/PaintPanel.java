@@ -15,6 +15,8 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
     private PaintModel model;
 
     private Point pendingCentre = null; // Memory for remembering where the user clicked first
+    private Point pendingCorner = null;        // The first corner when mouse press
+    private Point currentMousePoint = null;    // The current drag position (when previewing feedback)
 
     public PaintPanel(PaintModel model) {
         super(300, 300);
@@ -71,7 +73,40 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
                 }
 
                 break;
-            case "Rectangle": break;
+            case "Rectangle":
+                if (mouseEventType.equals(MouseEvent.MOUSE_PRESSED)) {
+                    pendingCorner = new Point(mouseEvent.getX(), mouseEvent.getY());
+                    currentMousePoint = null; // clear preview
+                    System.out.println("Started Rectangle");
+                }
+                else if (mouseEventType.equals(MouseEvent.MOUSE_DRAGGED)) {
+                    currentMousePoint = new Point(mouseEvent.getX(),mouseEvent.getY());
+                    this.redraw();
+
+                }
+                else if (mouseEventType.equals(MouseEvent.MOUSE_RELEASED)) {
+                    if (pendingCorner != null) {
+                        double x1 = pendingCorner.x;
+                        double y1 = pendingCorner.y;
+                        double x2 = mouseEvent.getX();
+                        double y2 = mouseEvent.getY();
+
+                        double width = Math.abs(x2 - x1);
+                        double height = Math.abs(y2 - y1);
+                        double topLeftX = Math.min(x1, x2);
+                        double topLeftY = Math.min(y1, y2);
+
+                        Rectangle r = new Rectangle(new Point(topLeftX, topLeftY), width, height);
+                        this.model.addRectangle(r);
+
+                        pendingCorner = null;
+                        }
+                    // Clear preview state
+                    pendingCorner = null;
+                    currentMousePoint = null;
+                    this.redraw();
+                }
+                break;
             case "Square": break;
             case "Squiggle":
                 if (mouseEventType.equals(MouseEvent.MOUSE_PRESSED)) {
@@ -124,6 +159,35 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
             g2d.fillOval(x - radius, y - radius, 2 * radius, 2 * radius);
         }
 
+        /**sandh610 @Author Kira Sandhu**/
+        // Draw Rectangles
+        ArrayList<Rectangle> rectangles = this.model.getRectangles();
+        g2d.setFill(Color.BLUE);
+        for (Rectangle rect : rectangles) {
+            double x = rect.getTopLeft().x;
+            double y = rect.getTopLeft().y;
+            double width = rect.getWidth();
+            double height = rect.getHeight();
+            g2d.fillRect(x, y, width, height);
+        }
+
+        // Draw the current rectangle preview when dragging
+        if (pendingCorner != null && currentMousePoint != null) {
+            double x1 = pendingCorner.x;
+            double y1 = pendingCorner.y;
+            double x2 = currentMousePoint.x;
+            double y2 = currentMousePoint.y;
+
+            double width = Math.abs(x2 - x1);
+            double height = Math.abs(y2 - y1);
+            double topLeftX = Math.min(x1, x2);
+            double topLeftY = Math.min(y1, y2);
+
+            g2d.setStroke(Color.BLUE);
+            g2d.strokeRect(topLeftX, topLeftY, width, height);
+        }
+        /**sandh610 @Author Kira Sandhu**/
+        // MUST BE LAST TO ENSURE SQUIGGLES DRAW OVER OTHER SHAPES I THINK
         // Draw all completed squiggles
         g2d.setStroke(Color.RED);
         for (ArrayList<Point> squiggle : this.model.getSquiggles()) {
@@ -133,8 +197,7 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
                 g2d.strokeLine(p1.x, p1.y, p2.x, p2.y);
             }
         }
-
-        // Draw the current squiggle (in-progress)
+        // Draw the current squiggle in real time
         ArrayList<Point> current = this.model.getCurrentSquiggle();
         if (current != null) {
             for (int i = 0; i < current.size() - 1; i++) {
