@@ -160,6 +160,7 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
             g2d.fillOval(x - radius, y - radius, 2 * radius, 2 * radius);
         }
 
+        //@Author Kira Sandhu
         // Draw Rectangles
         ArrayList<Rectangle> rectangles = this.model.getRectangles();
         g2d.setFill(Color.BLUE);
@@ -187,8 +188,11 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
             g2d.setStroke(Color.BLUE);
             g2d.strokeRect(topLeftX, topLeftY, width, height);
         }
-
-        // Draw all completed squiggles
+        /** @Author Kira Sandhu
+        * these next two implementations for squiggle case must be
+        * last things in redraw in ordeer to draw ontop of any shape
+        * Draw all completed squiggles
+         */
         g2d.setStroke(Color.RED);
         for (ArrayList<Point> squiggle : this.model.getSquiggles()) {
             for (int i = 0; i < squiggle.size() - 1; i++) {
