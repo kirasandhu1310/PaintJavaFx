@@ -68,4 +68,13 @@ public class PaintModel extends Observable {
         return currentSquiggle;
     }
 
+    public void addRectangle(Rectangle rectangle){
+        this.rectangles.add(rectangle);
+        this.setChanged();
+        this.notifyObservers();
+     }
+     public ArrayList<Rectangle> getRectangles(){
+        return this.rectangles;
+     }
+
 }
