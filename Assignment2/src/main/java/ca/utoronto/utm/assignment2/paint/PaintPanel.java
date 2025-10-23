@@ -11,12 +11,14 @@ import java.util.Observable;
 import java.util.Observer;
 
 public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Observer {
-    private String mode="Circle";
+    private String mode="";
     private PaintModel model;
 
+    private boolean drawingCircle = false;
+    private Double previewRadius = null; // Live radius while dragging
     private Point pendingCentre = null; // Memory for remembering where the user clicked first
     private Point pendingCorner = null;        // The first corner when mouse press
-    private Point currentMousePoint = null;    // The current drag position (when previewing feedback)
+    private Point currentMousePoint = null;    // The current drag position
 
 
     public PaintPanel(PaintModel model) {
@@ -53,8 +55,17 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
                 if(mouseEventType.equals(MouseEvent.MOUSE_PRESSED)) {
                     System.out.println("Started Circle");
                     pendingCentre = new Point(mouseEvent.getX(), mouseEvent.getY());
+                    previewRadius = 0.0;
+                    drawingCircle = true;
+                    redraw();
 
                 } else if (mouseEventType.equals(MouseEvent.MOUSE_DRAGGED)) {
+                    if (drawingCircle && pendingCentre != null) {
+                        double dx = mouseEvent.getX() - pendingCentre.x;
+                        double dy = mouseEvent.getY() - pendingCentre.y;
+                        previewRadius = Math.hypot(dx, dy);
+                        redraw();
+                    }
 
                 } else if (mouseEventType.equals(MouseEvent.MOUSE_MOVED)) {
 
@@ -69,7 +80,12 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
                             this.model.addCircle(c);
                             System.out.println("Added Circle");
                         }
+
+                        // Reseting the state of the variables so that no problems arise when making a new circle
+                        drawingCircle = false;
                         pendingCentre = null;
+                        previewRadius = null;
+                        redraw();
                     }
                 }
 
@@ -158,6 +174,16 @@ public class PaintPanel extends Canvas implements EventHandler<MouseEvent>, Obse
             double y = c.getCentre().y;
             double radius = c.getRadius();
             g2d.fillOval(x - radius, y - radius, 2 * radius, 2 * radius);
+        }
+
+        // Draw live preview for the circle while dragging
+        // Mahin Mia
+        if (drawingCircle && pendingCentre != null && previewRadius != null) {
+            g2d.setStroke(Color.GRAY);
+            g2d.setLineDashes(6);
+            g2d.strokeOval(pendingCentre.x - previewRadius, pendingCentre.y - previewRadius,
+                    2 * previewRadius, 2 * previewRadius);
+            g2d.setLineDashes(null);
         }
 
         //@Author Kira Sandhu
