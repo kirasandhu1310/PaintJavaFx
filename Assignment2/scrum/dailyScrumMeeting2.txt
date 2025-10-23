@@ -43,7 +43,7 @@ Oct 22,2025
 
 Oct 23,2025
 	What I did yesterday: study for csc207
-	What I will do today: Fix my repo, finish sprint1 and study finish studying weeks 1-4 for csc midterm
+	What I will do today: Fix my repo, finish US1.002, finish studying weeks 1-4 for csc midterm
 	Obstacles I face: fixing Broken repo
 
 Oct 24,2025
