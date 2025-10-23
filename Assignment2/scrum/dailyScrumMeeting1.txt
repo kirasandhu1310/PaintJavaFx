@@ -1,40 +1,40 @@
 # Fill in, commit and push each day.
-Member name: Allan Chen      email:alla.chen@mail.utoronto.ca     utorid:  chenq235
+Member name:      email:     utorid:   
 
 Oct 15,2025
-	What I did yesterday: N/A
-	What I will do today: N/A
-	Obstacles I face: N/A
+	What I did yesterday:
+	What I will do today:
+	Obstacles I face:
 
 Oct 16,2025
-	What I did yesterday: N/A as Lab was on the 16th
-	What I will do today: Find members, get the assignment, fill members.txt
-	Obstacles I face: merge conflict
+	What I did yesterday:
+	What I will do today:
+	Obstacles I face:
 
 Oct 17,2025
-	What I did yesterday: Find members, get the assignment, fill members.txt
-	What I will do today: Hopefully start on bug1.001
-	Obstacles I face: Study for csc258
+	What I did yesterday:
+	What I will do today:
+	Obstacles I face:
 
 Oct 18,2025
-	What I did yesterday: Study for csc258
-	What I will do today: Study for csc258
-	Obstacles I face: None
+	What I did yesterday:
+	What I will do today:
+	Obstacles I face:
 
 Oct 19,2025
-	What I did yesterday: Study for csc258
-	What I will do today: Study for csc258
-	Obstacles I face: None
+	What I did yesterday:
+	What I will do today:
+	Obstacles I face:
 
 Oct 20,2025
-	What I did yesterday: Study for csc258
-	What I will do today: Study for csc258
-	Obstacles I face: None
+	What I did yesterday:
+	What I will do today:
+	Obstacles I face:
 
 Oct 21,2025
-	What I did yesterday: Study for csc258
-	What I will do today: Finish BUG1.001
-	Obstacles I face: Learning how to import images in javafx
+	What I did yesterday:
+	What I will do today:
+	Obstacles I face:
 
 Oct 22,2025
 	What I did yesterday:

@@ -6,14 +6,10 @@
 # Sprint 1 Backlog UserStories go below
 
 --------------------------------------------------------------------------
-<<<<<<< HEAD
-TYPE     : BUG BUG1.001 : chenq235 : NotStarted
-=======
-TYPE     : BUG BUG1.001 : chenq235 : Completed
->>>>>>> origin/BUG1.001
+TYPE     : BUG BUG1.001 : UTORID : NotStarted
 NAME     : Icons instead of text for drawing mode selection
 PRIORITY : 1 
-ESTIMATE : (1 hour)    ACTUAL : 2.5 hrs
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
 ISSUE    : Would be nice to have icons instead of "Circle", "Rectangle", ...
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
@@ -58,10 +54,10 @@ SO THAT  : I can see the circle I am about to build on release of the mouse
            button.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US1.003 : sandh610 : Started
+TYPE     : USER STORY US1.003 : sandh610 : Completed
 NAME     : Draw Rectangle
 PRIORITY : 2
-ESTIMATE : 2.5 hrs   ACTUAL :
+ESTIMATE : 2.5 hrs   ACTUAL : 2hrs
 AS A     : user
 I WANT   : To click on one corner of a rectangle, drag, and release to
                    specify two corners of a rectangle to be drawn in the current style.
