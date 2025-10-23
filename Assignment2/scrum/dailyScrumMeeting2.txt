@@ -17,34 +17,34 @@ Oct 17,2025
 	Obstacles I face: Time management and not being able to repaint the entire model
 
 Oct 18,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Finished implementing BUG1.006
+	What I will do today: Let group mates claim and do some stuff as I have finished two tasks now
+	Obstacles I face: Studying for 102 Tutorial quiz
 
 Oct 19,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for 207 mid term and 102 tutorial quiz
+	What I will do today: Study for 102 Tutorial quiz and 207 midterm
+	Obstacles I face: Studying for 102 Tutorial quiz
 
 Oct 20,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for 207 mid term and 102 tutorial quiz
+	What I will do today: Study for 102 Tutorial quiz
+	Obstacles I face: Studying for 102 Tutorial quiz and 207 Midterm
 
 Oct 21,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for 102 tutorial quiz
+	What I will do today: Study for csc 207 midterm
+	Obstacles I face: No obstacles today
 
 Oct 22,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for csc207 midterm
+	What I will do today: Study for csc207 midterm
+	Obstacles I face: Fixing my broken repo
 
 Oct 23,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: study for csc207
+	What I will do today: Fix my repo, finish sprint1 and study finish studying weeks 1-4 for csc midterm
+	Obstacles I face: fixing Broken repo 
 
 Oct 24,2025
 	What I did yesterday:
