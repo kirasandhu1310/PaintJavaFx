@@ -22,9 +22,9 @@ Oct 18,2025
 	Obstacles I face: study for 207
 
 Oct 19,2025
-	What I did yesterday: started a bit of US1.003
-	What I will do today: finish it
-	Obstacles I face: study for 207
+	What I did yesterday:
+	What I will do today:
+	Obstacles I face:
 
 Oct 20,2025
 	What I did yesterday:
