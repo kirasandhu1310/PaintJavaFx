@@ -27,24 +27,24 @@ Oct 19,2025
 	Obstacles I face: study for 207
 
 Oct 20,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: finish US1.003
+	What I will do today: celbrate diwali
+	Obstacles I face: study 207
 
 Oct 21,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: celebrate diwali
+	What I will do today: study for 207
+	Obstacles I face: 207
 
 Oct 22,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: studied for 207
+	What I will do today: go to class
+	Obstacles I face: repo broke
 
 Oct 23,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: study for 207
+	What I will do today: fix repo
+	Obstacles I face: repo
 
 Oct 24,2025
 	What I did yesterday:
