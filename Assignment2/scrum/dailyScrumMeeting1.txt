@@ -1,50 +1,51 @@
 # Fill in, commit and push each day.
-Member name:      email:     utorid:   
+Member name: Allan Chen  email:alla.chen@mail.utoronto.ca   utorid:  chenq235
 
 Oct 15,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: N/A as Lab was on the 16th
+	What I will do today: N/A as Lab was on the 16th
+	Obstacles I face: N/A as Lab was on the 16th
 
 Oct 16,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: N/A as Lab was on the 16th
+	What I will do today: Find members, get the assignment, fill members.txt
+	Obstacles I face: merge conflicts
 
 Oct 17,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Find members, get the assignment, fill members.txt
+	What I will do today: Hopefully start on bug1.001
+	Obstacles I face: Study for csc258
 
 Oct 18,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for csc258
+	What I will do today: Study for csc258
+	Obstacles I face: None
 
 Oct 19,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for csc258
+	What I will do today: Study for csc258
+	Obstacles I face: None
 
 Oct 20,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for csc258
+	What I will do today: Study for csc258
+	Obstacles I face: None
 
 Oct 21,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for csc258
+	What I will do today: Finish BUG1.001
+	Obstacles I face: Learning how to import images in javafx
 
 Oct 22,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Finish BUG1.001
+	What I will do today: Study for csc 207 midterm
+	Obstacles I face: out repo broke
 
 Oct 23,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for csc 207 midterm
+	What I will do today: fix our repo and fix bug1 imeplementation
+	Obstacles I face: PaintPanel handle mouse by seeing the word the clicked on i.e "Circle". But bug1 required
+	the words not be there.
 
 Oct 24,2025
 	What I did yesterday:
@@ -155,4 +156,3 @@ Nov 14,2025
 	What I did yesterday:
 	What I will do today:
 	Obstacles I face:
-
