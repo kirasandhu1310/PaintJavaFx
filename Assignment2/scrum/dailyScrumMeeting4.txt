@@ -2,54 +2,54 @@
 Member name: Kira Sandhu     email: kira.sandhu@mail.utoronto.ca    utorid: sandh610
 
 Oct 15,2025
-	What I did yesterday: 102 midterm
-	What I will do today: study for 232
-	Obstacles I face: 232 midterm
+	What I did yesterday: 102 midterm.
+	What I will do today: study for 232.
+	Obstacles I face: 232 midterm.
 
 Oct 16,2025
-	What I did yesterday: study
-	What I will do today: 207 project and 232
-	Obstacles I face: 232
+	What I did yesterday: study.
+	What I will do today: 207 project and 232.
+	Obstacles I face: 232.
 
 Oct 17,2025
-	What I did yesterday: didnt do 207
-	What I will do today: bug1.005
-	Obstacles I face: implementing scribble instead of squiggle because i didnt read
+	What I did yesterday: didnt do 207.
+	What I will do today: bug1.005.
+	Obstacles I face: implementing scribble instead of squiggle because i didnt read.
 
 Oct 18,2025
-	What I did yesterday: BUG1.005
-	What I will do today: US1.003
-	Obstacles I face: study for 207
+	What I did yesterday: BUG1.005.
+	What I will do today: US1.003.
+	Obstacles I face: study for 207.
 
 Oct 19,2025
-	What I did yesterday: started a bit of US1.003
-	What I will do today: finish it
-	Obstacles I face: study for 207
+	What I did yesterday: started a bit of US1.003.
+	What I will do today: finish it.
+	Obstacles I face: study for 207.
 
 Oct 20,2025
-	What I did yesterday: finish US1.003
-	What I will do today: celbrate diwali
-	Obstacles I face: study 207
+	What I did yesterday: finish US1.003.
+	What I will do today: celbrate diwali.
+	Obstacles I face: study 207.
 
 Oct 21,2025
-	What I did yesterday: celebrate diwali
-	What I will do today: study for 207
-	Obstacles I face: 207
+	What I did yesterday: celebrate diwali.
+	What I will do today: study for 207.
+	Obstacles I face: 207.
 
 Oct 22,2025
-	What I did yesterday: studied for 207
-	What I will do today: go to class
-	Obstacles I face: repo broke
+	What I did yesterday: studied for 207.
+	What I will do today: go to class.
+	Obstacles I face: repo broke.
 
 Oct 23,2025
-	What I did yesterday: study for 207
-	What I will do today: fix repo
-	Obstacles I face: repo
+	What I did yesterday: study for 207.
+	What I will do today: fix repo.
+	Obstacles I face: repo.
 
 Oct 24,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: fix repo.
+	What I will do today: sprint1 complete.
+	Obstacles I face: n/a
 
 Oct 25,2025
 	What I did yesterday:
