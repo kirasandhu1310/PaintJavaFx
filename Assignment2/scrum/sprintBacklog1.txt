@@ -6,14 +6,14 @@
 # Sprint 1 Backlog UserStories go below
 
 --------------------------------------------------------------------------
-TYPE     : BUG BUG1.001 : chenq235 : Completed
+TYPE     : BUG BUG1.001 : chenq235 : Complete
 NAME     : Icons instead of text for drawing mode selection
 PRIORITY : 1 
 ESTIMATE : 1 hour    ACTUAL : 3 hours
 ISSUE    : Would be nice to have icons instead of "Circle", "Rectangle", ...
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG BUG1.002 : miamahin : Completed
+TYPE     : BUG BUG1.002 : miamahin : Complete
 NAME     : Drawing selection mode not indicated
 PRIORITY : 1
 ESTIMATE : 1 hour    ACTUAL : 1 hour
@@ -22,7 +22,7 @@ ISSUE    : Currently, you can't tell which mode "Circle", "Rectangle", ...
            to highlight the currently selected mode?
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG BUG1.005 : sandh610 : Completed
+TYPE     : BUG BUG1.005 : sandh610 : Complete
 NAME     : Squiggle is broken
 PRIORITY : 1
 ESTIMATE : 4 hours  ACTUAL : 1.5 hrs
@@ -31,7 +31,7 @@ ISSUE    : Squiggles are connected to each other by a straight line. Each drag
            the issue is with the representation of the squiggles in the Model.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG BUG1.006 : miamahin : Completed
+TYPE     : BUG BUG1.006 : miamahin : Complete
 NAME     : Circle drawing is broken
 PRIORITY : 1
 ESTIMATE : 1.5 hours    ACTUAL : 2.5 hours
@@ -40,7 +40,7 @@ ISSUE    : The first click should specify the center of the circle, with
            implementation.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US1.002 : miamahin : Completed
+TYPE     : USER STORY US1.002 : miamahin : Complete
 NAME     : Draw Circle Feedback
 PRIORITY : 2
 ESTIMATE : 2 hours    ACTUAL : 45 minutes
@@ -54,7 +54,7 @@ SO THAT  : I can see the circle I am about to build on release of the mouse
            button.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US1.003 : sandh610 : Completed
+TYPE     : USER STORY US1.003 : sandh610 : Complete
 NAME     : Draw Rectangle
 PRIORITY : 2
 ESTIMATE : 2.5 hrs   ACTUAL : 2hrs
@@ -64,7 +64,7 @@ I WANT   : To click on one corner of a rectangle, drag, and release to
 SO THAT  : I can add rectangles to my canvas
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US1.004 : kaushi95 : Completed
+TYPE     : USER STORY US1.004 : kaushi95 : Complete
 NAME     : Draw Rectangle Feedback
 PRIORITY : 2
 ESTIMATE : 2 hrs    ACTUAL : 2 hrs

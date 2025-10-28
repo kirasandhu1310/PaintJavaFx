@@ -16,10 +16,10 @@
 # as appropriate.
 
 --------------------------------------------------------------------------
-TYPE     : USER STORY US?.005 : UTORID : NotStarted 
+TYPE     : USER STORY US2.005 : sandh610 : InProgress
 NAME     : Color selector
 PRIORITY : 3
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ESTIMATE : 3hrs   ACTUAL :
 AS A     : user
 I WANT   : To be able to select the current drawing color, to be applied
            to subsequent shapes. Example: 
@@ -118,23 +118,7 @@ I WANT   : To click on one corner of an oval’s bounding rectangle, drag, and
 SO THAT  : I can add ovals to my canvas.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG BUG1.001 : chenq235 : Completed
-NAME     : Icons instead of text for drawing mode selection
-PRIORITY : 1
-ESTIMATE : 1 hour    ACTUAL : 3 hours
-ISSUE    : Would be nice to have icons instead of "Circle", "Rectangle", ...
---------------------------------------------------------------------------
---------------------------------------------------------------------------
-TYPE     : BUG BUG1.002 : miamahin : Completed
-NAME     : Drawing selection mode not indicated
-PRIORITY : 1
-ESTIMATE : 1 hour    ACTUAL : 1 hour
-ISSUE    : Currently, you can't tell which mode "Circle", "Rectangle", ...
-           is currently selected. Is there a way
-           to highlight the currently selected mode?
---------------------------------------------------------------------------
---------------------------------------------------------------------------
-TYPE     : BUG BUG2.003 : miamahin : Started
+TYPE     : BUG BUG2.003 : miamahin : InProgress
 NAME     : Architecture behind choosing selection mode is poor
 PRIORITY : 3
 ESTIMATE : 1 day    ACTUAL :
@@ -156,8 +140,26 @@ ISSUE    : Having a list of different types of drawable things in the
            Consider some design patterns, or change of responsibility
            here.
 --------------------------------------------------------------------------
+
+# COMPLETED USER STORIES/BUGS BELOW ###########################################
 --------------------------------------------------------------------------
-TYPE     : BUG BUG1.005 : sandh610 : Completed
+TYPE     : BUG BUG1.001 : chenq235 : Complete
+NAME     : Icons instead of text for drawing mode selection
+PRIORITY : 1
+ESTIMATE : 1 hour    ACTUAL : 3 hours
+ISSUE    : Would be nice to have icons instead of "Circle", "Rectangle", ...
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : BUG BUG1.002 : miamahin : Complete
+NAME     : Drawing selection mode not indicated
+PRIORITY : 1
+ESTIMATE : 1 hour    ACTUAL : 1 hour
+ISSUE    : Currently, you can't tell which mode "Circle", "Rectangle", ...
+           is currently selected. Is there a way
+           to highlight the currently selected mode?
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : BUG BUG1.005 : sandh610 : Complete
 NAME     : Squiggle is broken
 PRIORITY : 1
 ESTIMATE : 4 hours   ACTUAL : 1.5 hrs
@@ -166,7 +168,7 @@ ISSUE    : Squiggles are connected to each other by a straight line. Each drag
            the issue is with the representation of the squiggles in the Model.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG BUG1.006 : miamahin : Completed
+TYPE     : BUG BUG1.006 : miamahin : Complete
 NAME     : Circle drawing is broken
 PRIORITY : 1
 ESTIMATE : 1.5 hours    ACTUAL : 2.5 hours
@@ -174,8 +176,6 @@ ISSUE    : The first click should specify the center of the circle, with
            a drag for the radius. This is not the case in the current
            implementation.
 --------------------------------------------------------------------------
-
-# COMPLETED USER STORIES/BUGS BELOW ###########################################
 --------------------------------------------------------------------------
 TYPE     : USER STORY US1.001 : rosenbl6 : Complete
 NAME     : Draw Circle
@@ -187,7 +187,7 @@ I WANT   : To click the center of the circle, drag, and release to specify
 SO THAT  : I can add circles to my canvas
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US1.002 : miamahin : Completed
+TYPE     : USER STORY US1.002 : miamahin : Complete
 NAME     : Draw Circle Feedback
 PRIORITY : 2
 ESTIMATE : 2 hours    ACTUAL : 45 minutes
@@ -201,7 +201,7 @@ SO THAT  : I can see the circle I am about to build on release of the mouse
            button.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US1.003 : sandh610 : Completed
+TYPE     : USER STORY US1.003 : sandh610 : Complete
 NAME     : Draw Rectangle
 PRIORITY : 2
 ESTIMATE : 2.5 hrs   ACTUAL : 2 hrs
@@ -211,12 +211,12 @@ I WANT   : To click on one corner of a rectangle, drag, and release to
 SO THAT  : I can add rectangles to my canvas
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US1.004 : kaushi95 : Completed
+TYPE     : USER STORY US1.004 : kaushi95 : Complete
 NAME     : Draw Rectangle Feedback
 PRIORITY : 2
 ESTIMATE : 2 hrs    ACTUAL : 2 hrs
 AS A     : user
-I WANT   : Similarly to Draw Circle Feedback, display the rectangle in mid construction.
+I WANT   : Similarly to Draw Circle Feedback, display the rectangle in mid-construction.
 SO THAT  : I can see the rectangle I am about to build on release of the mouse button.
 --------------------------------------------------------------------------
 
