@@ -33,43 +33,43 @@ Oct 20,2025
 
 Oct 21,2025
 	What I did yesterday: Study for 102 tutorial quiz
-	What I will do today: Study for csc 207 midterm
+	What I will do today: Study for CSC207 midterm
 	Obstacles I face: No obstacles today
 
 Oct 22,2025
-	What I did yesterday: Study for csc207 midterm
-	What I will do today: Study for csc207 midterm
+	What I did yesterday: Study for CSC207 midterm
+	What I will do today: Study for CSC207 midterm
 	Obstacles I face: Fixing my broken repo
 
 Oct 23,2025
-	What I did yesterday: study for csc207
+	What I did yesterday: study for the csc207 midterm
 	What I will do today: Fix my repo, finish US1.002, finish studying weeks 1-4 for csc midterm
 	Obstacles I face: fixing Broken repo
 
 Oct 24,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Fixed our repo that was broken.
+	What I will do today: Study for CSC207 midterm
+	Obstacles I face: Having migraines which made it difficult to study for the midterm
 
 Oct 25,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Studied for the CSC207 midterm
+	What I will do today: Write the CSC207 midterm and complete MAT223 webwork Assignment
+	Obstacles I face: No obstacles today
 
 Oct 26,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Wrote the CSC207 midterm and completed the MAT223 webwork assignment
+	What I will do today: Complete my MAT223 written assignment.
+	Obstacles I face: Sprint planning sprint 2
 
 Oct 27,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Completed the MAT223 written assignment.
+	What I will do today: Have personal Family things to do today
+	Obstacles I face: CSC207 Sprint 2 planning and implementation
 
 Oct 28,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Did some personal family things.
+	What I will do today: Write out the three Square, Triangle and Oval user stories and complete BUG2.003
+	Obstacles I face: Time, because it will take a long time to do all of this.
 
 Oct 29,2025
 	What I did yesterday:
