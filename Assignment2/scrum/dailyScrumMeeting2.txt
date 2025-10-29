@@ -72,9 +72,9 @@ Oct 28,2025
 	Obstacles I face: Time, because it will take a long time to do all of this.
 
 Oct 29,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Finished writing out the three user stories for this sprint and started working on BUG2.003
+	What I will do today: Finish BUG2.003
+	Obstacles I face: Not being able to fully understand a couple of design patterns, but I was able in the end.
 
 Oct 30,2025
 	What I did yesterday:

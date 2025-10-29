@@ -6,10 +6,10 @@
 # Sprint 2 Backlog UserStories go below
 
 --------------------------------------------------------------------------
-TYPE     : BUG BUG2.003 : miamahin : InProgress
+TYPE     : BUG BUG2.003 : miamahin : Completed
 NAME     : Architecture behind choosing selection mode is poor
 PRIORITY : 3
-ESTIMATE : 1 day    ACTUAL :
+ESTIMATE : 1 day    ACTUAL : 2 days
 ISSUE    : Code is not modular and is difficult to expand. Need a better
            architecture behind selecting a drawing mode, and handling
            the drawing events. Consider some design patterns here.
@@ -49,27 +49,4 @@ I WANT   : To click on one corner of an oval’s bounding rectangle, drag, and
            release to set the opposite corner. The oval is drawn in
            the current style.
 SO THAT  : I can add ovals to my canvas.
---------------------------------------------------------------------------
---------------------------------------------------------------------------
-TYPE     : USER STORY US2.005 : sandh610 : InProgress
-NAME     : Color selector
-PRIORITY : 3
-ESTIMATE : 3hrs   ACTUAL :
-AS A     : user
-I WANT   : To be able to select the current drawing color, to be applied
-           to subsequent shapes. Example:
-           		selects color red
-           		mode circle
-           		draw a circle
-           		draw a circle
-           		mode rectangle
-           		draw a rectangle
-           		select color green
-           		draw a rectangle
-           		draw a rectangle
-           		select mode squiggle
-           		draw a squiggle
-           	results in two red circles and a red rectangle as well as
-           	two green rectangles and a green squiggle
-SO THAT  :
 --------------------------------------------------------------------------
