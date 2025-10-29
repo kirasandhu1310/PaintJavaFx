@@ -4,67 +4,43 @@ import java.util.ArrayList;
 import java.util.Observable;
 
 public class PaintModel extends Observable {
-    private ArrayList<Point> points = new ArrayList<Point>();
-    private ArrayList<Circle> circles = new ArrayList<Circle>();
-    private ArrayList<Rectangle> rectangles = new ArrayList<>();
-    private ArrayList<ArrayList<Point>> squiggles = new ArrayList<>();
-    private ArrayList<Point> currentSquiggle = null;
+    private final ArrayList<Shape> shapes = new ArrayList<>();
 
-    public void addPoint(Point p){
-        this.points.add(p);
-        this.setChanged();
-        this.notifyObservers();
-    }
-    public ArrayList<Point> getPoints(){
-        return points;
+    public void addShape(Shape d) {
+        if (d == null) return;
+        shapes.add(d);
+        fireChange();
     }
 
-    public void addCircle(Circle c){
-        this.circles.add(c);
-        this.setChanged();
-        this.notifyObservers();
-    }
-    public ArrayList<Circle> getCircles(){
-        return circles;
-    }
-
-    // Call when mouse is pressed
-    public void startSquiggle(){
-        currentSquiggle = new ArrayList<>();
-        squiggles.add(currentSquiggle);
-        this.setChanged();
-        this.notifyObservers();
-    }
-    // when mouse is dragged
-    public void addPointToCurrent(Point p){
-        if(currentSquiggle != null){
-            currentSquiggle.add(p);
-            this.setChanged();
-            this.notifyObservers();
+    /** undo last add essentially removing the most recently added shape
+     */
+    public Shape removeLast() {
+        if (shapes.isEmpty()) {
+            return null;
         }
+        Shape shape = shapes.removeLast();
+        fireChange();
+        return shape;
     }
 
-    public void addRectangle(Rectangle rectangle){
-        this.rectangles.add(rectangle);
-        this.setChanged();
-        this.notifyObservers();
-    }
-    public ArrayList<Rectangle> getRectangles(){
-        return this.rectangles;
+    /** Clear all shapes
+     */
+    public void clearAllShapes() {
+        if (shapes.isEmpty()) {
+            return;
+        }
+
+        shapes.clear();
+        fireChange();
     }
 
-    // when mouse is released
-    public void endCurrentSquiggle(){
-        currentSquiggle = null;
-        this.setChanged();
-        this.notifyObservers();
+    /** returns the live list */
+    public ArrayList<Shape> getShapes() {
+        return shapes;
     }
-    // get method squiggle
-    public ArrayList<ArrayList<Point>> getSquiggles() {
-        return squiggles;
-    }
-    // get method currentSquiggle
-    public ArrayList<Point> getCurrentSquiggle() {
-        return currentSquiggle;
+
+    private void fireChange() {
+        setChanged();
+        notifyObservers();
     }
 }

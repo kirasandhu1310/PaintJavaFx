@@ -1,25 +1,101 @@
 package ca.utoronto.utm.assignment2.paint;
 
-public class Rectangle {
+import javafx.scene.canvas.GraphicsContext;
+import javafx.scene.input.MouseEvent;
+import javafx.scene.paint.Color;
+
+public class Rectangle extends Shape { // Used Kira's Implementation here
+
     private Point topLeft;
     private double width;
     private double height;
 
-    public Rectangle(Point topLeft, double width, double height) {
-        this.topLeft = topLeft; // Create rectangle from top left
+    // Corner-based helpers for Square and anchor
+    private Point firstCorner; // anchor on press
+    private Point secondCorner; // shows live on drag and final on release of mouse
+
+    public Rectangle(Point firstCorner, Point secondCorner, PaintModel model) {
+        super(model);
+        this.firstCorner = firstCorner;
+        this.secondCorner = secondCorner;
+        recomputeBoxFromCorners();
+    }
+
+    public Point getTopLeft() {
+        return this.topLeft;
+    }
+    public double getWidth() {
+        return this.width;
+    }
+    public double getHeight() {
+        return this.height;
+    }
+    public Point getFirstCorner() {
+        return this.firstCorner;
+    }
+    public Point getSecondCorner() {
+        return this.secondCorner;
+    }
+
+    public void setTopLeft(Point topLeft) {
+        // Move the box such that top-left changes, keep current width/height
+        this.topLeft = topLeft;
+        // Update corners to stay coherent with the box
+        this.firstCorner = new Point(topLeft.x, topLeft.y);
+        this.secondCorner = new Point(topLeft.x + width, topLeft.y + height);
+    }
+    public void setWidth(double width) {
+        this.width = width;
+        this.secondCorner = new Point(this.topLeft.x + width, this.topLeft.y + this.height);
+    }
+    public void setHeight(double height) {
+        this.height = height;
+        this.secondCorner = new Point(this.topLeft.x + this.width, this.topLeft.y + height);
+    }
+
+    /**
+     * Set the second corner then calculate again
+     * Square will override this to make sure all the sides are equal
+     */
+    public void setSecondCorner(Point secondCorner) {
+        this.secondCorner = secondCorner;
+        recomputeBoxFromCorners();
+    }
+
+    private void recomputeBoxFromCorners() {
+        double x1 = firstCorner.x;
+        double y1 = firstCorner.y;
+        double x2 = secondCorner.x;
+        double y2 = secondCorner.y;
+
+        double width = Math.abs(x2 - x1);
+        double height = Math.abs(y2 - y1);
+        double topLeftX = Math.min(x1, x2);
+        double topLeftY = Math.min(y1, y2);
+
+        this.topLeft = new Point(topLeftX, topLeftY);
         this.width = width;
         this.height = height;
     }
-    // set and get methods for each instance
-    public Point getTopLeft() {return topLeft;}
 
-    public void setTopLeft(Point topLeft) {this.topLeft = topLeft;}
+    // Shape (Strategy)
+    @Override
+    public void updateCanvas(MouseEvent mouseE) {
+        // Update preview the rectangle while dragging and then will finalize itself on release
+        Point point = new Point(mouseE.getX(), mouseE.getY());
+        this.setSecondCorner(point);
 
-    public double getWidth() {return width;}
+        if (MouseEvent.MOUSE_RELEASED.equals(mouseE.getEventType())) {
+            this.setSecondCorner(point);
+            this.canvasModel.addShape(this); // self-add to model keeping the program modularity
+        }
+    }
 
-    public void setWidth(double width) {this.width = width;}
-
-    public double getHeight() {return height;}
-
-    public void setHeight(double height) {this.height = height;}
+    @Override
+    public void drawShapes(GraphicsContext g2d) {
+        g2d.setFill(Color.BLUE);
+        g2d.fillRect(this.topLeft.x, this.topLeft.y, this.width, this.height);
+    }
 }
+
+
