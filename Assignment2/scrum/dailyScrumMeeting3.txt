@@ -1,15 +1,15 @@
 # Fill in, commit and push each day.
-Member name:      email:     utorid:   
+Member name:  Shaurya Kaushik    email: shaurya.kaushik@mail.utoronto.ca    utorid: kaushi95
 
 Oct 15,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday:N/A as Lab was on the 16th
+	What I will do today:N/A as Lab was on the 16th
+	Obstacles I face:N/A as Lab was on the 16th
 
 Oct 16,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: N/A as Lab was on the 16th
+	What I will do today: made a group and picked the bug i will fix
+	Obstacles I face: figuring out the problem with my bug
 
 Oct 17,2025
 	What I did yesterday:
