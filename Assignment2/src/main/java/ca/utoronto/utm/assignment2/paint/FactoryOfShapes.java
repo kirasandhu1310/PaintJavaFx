@@ -36,6 +36,10 @@ public class FactoryOfShapes {
                 Point firstCorner = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
                 yield new Oval(firstCorner, firstCorner, this.canvasModel);
             }
+            case "Triangle" -> {
+                Point apex = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
+                yield new Triangle(apex, this.canvasModel);
+            }
             default -> null;
         };
     }
