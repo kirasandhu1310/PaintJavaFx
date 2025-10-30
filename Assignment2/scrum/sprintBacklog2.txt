@@ -28,15 +28,14 @@ I WANT   : To click on one corner of a square, drag, and release to specify
 SO THAT  : I can add perfect squares to my canvas.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US2.009 : UTORID : NotStarted
+TYPE     : USER STORY US2.009 : sandh610 : Started
 NAME     : Draw Triangle
 PRIORITY : 2
 ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
 AS A     : user
-I WANT   : To click on one corner, drag, and release to set an invisible
-           bounding box, and have a triangle drawn inside it (base on the
-           bottom edge, apex at the midpoint of the top edge) in the
-           current style.
+I WANT   : To click on the apex, drag either to left or right creating a
+           line and have it mirrored on opposite side, and connect the
+           new line creating an isosceles triangle.
 SO THAT  : I can add triangles on my canvas.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------

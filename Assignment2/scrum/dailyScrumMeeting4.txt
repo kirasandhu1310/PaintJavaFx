@@ -67,19 +67,20 @@ Oct 27,2025
 	Obstacles I face: n/a.
 
 Oct 28,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Realized I worked on the wrong US.
+	What I will do today: Wait for refactoring.
+	Obstacles I face: N/A.
 
 Oct 29,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday:  Went downtown.
+	What I will do today: Start triangle implementation.
+	Obstacles I face:  UTM servers were down.
 
 Oct 30,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Went to work.
+	What I will do today: Start and finish triangle.
+	Obstacles I face: Groupmate made his branch the
+	                  new head so gotta deal with that.
 
 Oct 31,2025
 	What I did yesterday:
