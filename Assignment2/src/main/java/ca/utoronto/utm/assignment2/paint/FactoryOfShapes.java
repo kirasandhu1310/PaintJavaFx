@@ -31,6 +31,10 @@ public class FactoryOfShapes {
                 Point startPoint = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
                 yield new Squiggle(startPoint, this.canvasModel);
             }
+            case "Oval" -> {  // Oval class added - Allan Chen
+                Point firstCorner = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
+                yield new Oval(firstCorner, firstCorner, this.canvasModel);
+            }
             default -> null;
         };
     }

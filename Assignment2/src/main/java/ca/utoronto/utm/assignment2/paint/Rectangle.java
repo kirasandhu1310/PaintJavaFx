@@ -5,14 +5,14 @@ import javafx.scene.input.MouseEvent;
 import javafx.scene.paint.Color;
 
 public class Rectangle extends Shape { // Used Kira's Implementation here
-
-    private Point topLeft;
-    private double width;
-    private double height;
+    // Private -> Protected, it's child needs it - Allan
+    protected Point topLeft;
+    protected double width;
+    protected double height;
 
     // Corner-based helpers for Square and anchor
-    private Point firstCorner; // anchor on press
-    private Point secondCorner; // shows live on drag and final on release of mouse
+    protected Point firstCorner; // anchor on press
+    protected Point secondCorner; // shows live on drag and final on release of mouse
 
     public Rectangle(Point firstCorner, Point secondCorner, PaintModel model) {
         super(model);

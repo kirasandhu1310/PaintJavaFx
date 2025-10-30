@@ -8,7 +8,7 @@ import javafx.scene.input.MouseEvent;
  * @author Mahin Mia
  */
 public abstract class Shape {
-    public static String [] shapes = { "Circle", "Rectangle", "Square", "Squiggle", "Polyline"};
+    public static String [] shapes = { "Circle", "Rectangle", "Square", "Squiggle", "Polyline", "Oval"};
     protected final PaintModel canvasModel;
 
     public Shape(PaintModel canvasModel) {

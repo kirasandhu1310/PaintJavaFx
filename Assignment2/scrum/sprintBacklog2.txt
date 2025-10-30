@@ -40,10 +40,10 @@ I WANT   : To click on one corner, drag, and release to set an invisible
 SO THAT  : I can add triangles on my canvas.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US2.010 : UTORID : NotStarted
+TYPE     : USER STORY US2.010 : chenq235 : Completed
 NAME     : Draw Oval
 PRIORITY : 2
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ESTIMATE : 1 hour   ACTUAL : 1 hour
 AS A     : user
 I WANT   : To click on one corner of an oval’s bounding rectangle, drag, and
            release to set the opposite corner. The oval is drawn in

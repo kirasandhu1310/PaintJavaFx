@@ -48,39 +48,39 @@ Oct 23,2025
 	the words not be there.
 
 Oct 24,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for csc 207 midterm
+	What I will do today:  Study for csc 207 midterm
+	Obstacles I face: nothing
 
 Oct 25,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for csc 207 midterm
+	What I will do today: csc 207 midterm
+	Obstacles I face: csc 207 midterm
 
 Oct 26,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: csc 207 midterm
+	What I will do today: nothing
+	Obstacles I face: nothing
 
 Oct 27,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: nothing
+	What I will do today: nothing
+	Obstacles I face: nothing
 
 Oct 28,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: nothing
+	What I will do today: start on oval implementation
+	Obstacles I face: oval is implemented like a rectangle not a circle
 
 Oct 29,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: looked over US oval
+	What I will do today: update the icons, hollow background and add triangle + oval
+	Obstacles I face: none
 
 Oct 30,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: icon
+	What I will do today: oval implementation and add oval to factory of shapes and shape
+	Obstacles I face: realise oval is a rectangle so it extends it, need to change rectangle attributes to protected
 
 Oct 31,2025
 	What I did yesterday:
