@@ -96,16 +96,6 @@ I WANT   : To click on one corner of a square, drag, and release to specify
            so that the width and height are equal, and be drawn in the current style.
 SO THAT  : I can add perfect squares to my canvas.
 --------------------------------------------------------------------------
-TYPE     : USER STORY US2.009 : sandh610 : Started
-NAME     : Draw Triangle
-PRIORITY : 2
-ESTIMATE : 2 hours   ACTUAL :
-AS A     : user
-I WANT   : To click on the apex, drag either to left or right creating a
-           line and have it mirrored on opposite side, and connect the
-           new line creating an isosceles triangle.
-SO THAT  : I can add triangles on my canvas.
---------------------------------------------------------------------------
 TYPE     : USER STORY US2.010 : UTORID : NotStarted
 NAME     : Draw Oval
 PRIORITY : 2
@@ -218,6 +208,16 @@ AS A     : user
 I WANT   : Similarly to Draw Circle Feedback, display the rectangle in mid-construction.
 SO THAT  : I can see the rectangle I am about to build on release of the mouse button.
 --------------------------------------------------------------------------
-
+--------------------------------------------------------------------------
+TYPE     : USER STORY US2.009 : sandh610 : Completed
+NAME     : Draw Triangle
+PRIORITY : 2
+ESTIMATE : 2 hours   ACTUAL : 3hrs
+AS A     : user
+I WANT   : To click on the apex, drag either to left or right creating a
+           line and have it mirrored on opposite side, and connect the
+           new line creating an isosceles triangle.
+SO THAT  : I can add triangles on my canvas.
+--------------------------------------------------------------------------
 # OMITTED USER STORIES/BUGS BELOW   ###########################################
 
