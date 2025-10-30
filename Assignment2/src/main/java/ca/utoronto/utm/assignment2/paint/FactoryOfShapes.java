@@ -24,8 +24,9 @@ public class FactoryOfShapes {
                 yield new Rectangle(firstCorner, firstCorner, this.canvasModel);
             }
             case  "Square" -> {
-                yield null; // Temporary placeholder for square and if you want to add more shapes just do Case "Shape" -> {yield x}
-                // Yield is just used to return the code in this block of the enhanced s
+                Point firstCorner = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
+                yield new Square(firstCorner, firstCorner, this.canvasModel);
+
             }
             case "Squiggle" -> {
                 Point startPoint = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
