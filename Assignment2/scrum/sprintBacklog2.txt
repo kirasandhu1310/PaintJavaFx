@@ -17,10 +17,10 @@ ISSUE    : Code is not modular and is difficult to expand. Need a better
            'if' blocks in the PaintPanel mouse event code.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US2.008 : UTORID : NotStarted
+TYPE     : USER STORY US2.008 : Kaushi95 : Completed
 NAME     : Draw Square
 PRIORITY : 2
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ESTIMATE : 1 hour   ACTUAL : 1 hour
 AS A     : user
 I WANT   : To click on one corner of a square, drag, and release to specify
            two opposite corners of its bounding box. The shape must be
