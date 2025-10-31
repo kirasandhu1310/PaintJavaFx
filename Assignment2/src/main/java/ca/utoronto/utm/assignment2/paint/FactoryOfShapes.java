@@ -2,44 +2,31 @@ package ca.utoronto.utm.assignment2.paint;
 
 import javafx.scene.input.MouseEvent;
 
-/** Responsible for handling the cases (javadoc will be updated to be proper later)
- *
- * @author Mahin Mia
+/**
+ * Creates and returns a new Shape object
+ * based on the current drawing mode selected by the user.
  */
 public class FactoryOfShapes {
-    private PaintModel canvasModel;
+    private final PaintModel model;
 
-    public FactoryOfShapes(PaintModel canvasModel) {
-        this.canvasModel = canvasModel;
+    public FactoryOfShapes(PaintModel model) {
+        this.model = model;
     }
 
-    public Shape createShape(String mode, MouseEvent mouseClickEvent) {
-        return switch (mode) {
-            case "Circle" -> {
-                Point centre = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
-                yield new Circle(centre, 0, this.canvasModel);
-            }
-            case "Rectangle" -> {
-                Point firstCorner = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
-                yield new Rectangle(firstCorner, firstCorner, this.canvasModel);
-            }
-            case  "Square" -> {
-                Point firstCorner = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
-                yield new Square(firstCorner, firstCorner, this.canvasModel);
+    public Shape createShape(String mode, MouseEvent e) {
+        if (mode == null || e == null) {
+            return null;
+        }
 
-            }
-            case "Squiggle" -> {
-                Point startPoint = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
-                yield new Squiggle(startPoint, this.canvasModel);
-            }
-            case "Oval" -> {  // Oval class added - Allan Chen
-                Point firstCorner = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
-                yield new Oval(firstCorner, firstCorner, this.canvasModel);
-            }
-            case "Triangle" -> {
-                Point apex = new Point(mouseClickEvent.getX(), mouseClickEvent.getY());
-                yield new Triangle(apex, this.canvasModel);
-            }
+        Point click = new Point(e.getX(), e.getY());
+
+        return switch (mode) {
+            case "Circle" -> new Circle(click, 0.0, model);
+            case "Rectangle" -> new Rectangle(click, click, model);
+            case "Square" -> new Square(click, click, model);
+            case "Squiggle" -> new Squiggle(click, model);
+            case "Oval" -> new Oval(click, click, model);
+            case "Triangle" -> new Triangle(click, model);
             default -> null;
         };
     }
