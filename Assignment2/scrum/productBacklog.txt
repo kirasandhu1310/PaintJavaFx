@@ -85,38 +85,6 @@ I WANT   : To be able to select the current line thickness, to be applied
            	rectangle as well as two thickly outlined rectangles and a thick squiggle
 SO THAT  : 
 --------------------------------------------------------------------------
--------------------------------------------------------------------------
-TYPE     : USER STORY US2.008 : UTORID : NotStarted
-NAME     : Draw Square
-PRIORITY : 2
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
-AS A     : user
-I WANT   : To click on one corner of a square, drag, and release to specify
-           two opposite corners of its bounding box. The shape must be
-           so that the width and height are equal, and be drawn in the current style.
-SO THAT  : I can add perfect squares to my canvas.
---------------------------------------------------------------------------
-TYPE     : USER STORY US2.010 : UTORID : NotStarted
-NAME     : Draw Oval
-PRIORITY : 2
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
-AS A     : user
-I WANT   : To click on one corner of an oval’s bounding rectangle, drag, and
-           release to set the opposite corner. The oval is drawn in
-           the current style.
-SO THAT  : I can add ovals to my canvas.
---------------------------------------------------------------------------
---------------------------------------------------------------------------
-TYPE     : BUG BUG2.003 : miamahin : Completed
-NAME     : Architecture behind choosing selection mode is poor
-PRIORITY : 3
-ESTIMATE : 1 day    ACTUAL : 2 days
-ISSUE    : Code is not modular and is difficult to expand. Need a better
-           architecture behind selecting a drawing mode, and handling
-           the drawing events. Consider some design patterns here.
-           Refactor ShapeChooserPanel and PaintPanel to get rid of the
-           'if' blocks in the PaintPanel mouse event code.
---------------------------------------------------------------------------
 --------------------------------------------------------------------------
 TYPE     : BUG BUG?.004 : UTORID : NotStarted 
 NAME     : Architecture behind Model is poor
@@ -218,6 +186,39 @@ I WANT   : To click on the apex, drag either to left or right creating a
            line and have it mirrored on opposite side, and connect the
            new line creating an isosceles triangle.
 SO THAT  : I can add triangles on my canvas.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US2.010 : chenq235 : Completed
+NAME     : Draw Oval
+PRIORITY : 2
+ESTIMATE : 1 hour   ACTUAL : 1 hour
+AS A     : user
+I WANT   : To click on one corner of an oval’s bounding rectangle, drag, and
+           release to set the opposite corner. The oval is drawn in
+           the current style.
+SO THAT  : I can add ovals to my canvas.
+--------------------------------------------------------------------------
+-------------------------------------------------------------------------
+TYPE     : USER STORY US2.008 : kaushi95 : Complete
+NAME     : Draw Square
+PRIORITY : 2
+ESTIMATE : 2 hours  ACTUAL : 1 hour
+AS A     : user
+I WANT   : To click on one corner of a square, drag, and release to specify
+           two opposite corners of its bounding box. The shape must be
+           so that the width and height are equal, and be drawn in the current style.
+SO THAT  : I can add perfect squares to my canvas.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : BUG BUG2.003 : miamahin : Completed
+NAME     : Architecture behind choosing selection mode is poor
+PRIORITY : 3
+ESTIMATE : 1 day    ACTUAL : 2 days
+ISSUE    : Code is not modular and is difficult to expand. Need a better
+           architecture behind selecting a drawing mode, and handling
+           the drawing events. Consider some design patterns here.
+           Refactor ShapeChooserPanel and PaintPanel to get rid of the
+           'if' blocks in the PaintPanel mouse event code.
 --------------------------------------------------------------------------
 # OMITTED USER STORIES/BUGS BELOW   ###########################################
 
