@@ -77,29 +77,29 @@ Oct 29,2025
 	Obstacles I face: Not being able to fully understand a couple of design patterns, but I was able in the end.
 
 Oct 30,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Completed BUG2.003
+	What I will do today: Touch up my implementation to improve it
+	Obstacles I face: Studying for my midterms
 
 Oct 31,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: improved my BUG2.003 Implementation
+	What I will do today: Study for Midterms
+	Obstacles I face: Appointment
 
 Nov 1,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for Midterms
+	What I will do today: Study for Midterms
+	Obstacles I face: No obstacles were faced today
 
 Nov 2,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Study for Midterms
+	What I will do today: Sprint meeting with the team to discuss what features we will be adding to the product log and sprintBacklog3
+	Obstacles I face: No obstacles faced today
 
 Nov 3,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Sprint meeting with the team to discuss sprint 3
+	What I will do today: Write out three extra user stories to implement in sprint 3
+	Obstacles I face: Starting of classes and studying for my midterms
 
 Nov 4,2025
 	What I did yesterday:

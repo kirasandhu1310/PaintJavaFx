@@ -2,16 +2,6 @@
 # to the appropriate sprintBacklogN.txt after the 
 # Sprint Planning Meeting.
 
-Mahin - pull master
-Make scrum/pullRequests.txt.
-Architecture - Allan
-US3.005 -Kira
-US3.006 - Shaurya
-US3.007 - Shaurya
-US3.008 - Implement polyline - Kira
-US3.009 - Wipe board  -Mahin
-US3.010 - FillArch - Mahin
-
 # Sprint 3 Oct 31-Nov 06, 2025
 # Sprint 3 Backlog UserStories go below
 --------------------------------------------------------------------------
@@ -84,8 +74,43 @@ I WANT   : To be able to select the current line thickness, to be applied
            	rectangle as well as two thickly outlined rectangles and a thick squiggle
 SO THAT  :
 --------------------------------------------------------------------------
+TYPE     : USER STORY US3.001 : UTORID : NotStarted
+NAME     : Draw Polyline
+PRIORITY : 3
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+AS A     : user
+I WANT   : To click multiple points to create a polyline.
+           each polyline segment that I click to create is a straight line segment
+SO THAT  : I can draw polylines
+STEPS    : 1) Select Polyline mode
+           2) Click to add points/vertices and will have temporary preview line from
+              last point to the current location of the cursor
+           3) Double-click to finalize the polyline
+           4) Pressing ESC on the keyboard cancels an in-progress polyline
 --------------------------------------------------------------------------
-TYPE     : BUG BUG?.004 : UTORID : NotStarted
+TYPE     : USER STORY US3.002 : miamahin : NotStarted
+NAME     : Wipe Board/Clear Canvas
+PRIORITY : 3
+ESTIMATE : 2 hour    ACTUAL :
+AS A     : user
+I WANT   : A Clear action to remove all shapes from the canvas (with confirmation check before clearing)
+SO THAT  : I can quickly start a new drawing or clear mistakes without having to restart the program.
+STEPS    : 1) Click "Wipe Board" button or menu item (Developer Discretion)
+           2) Then a Confirm dialog will pop up stating: "Clear all shapes?"
+           3) Canvas becomes empty
+--------------------------------------------------------------------------
+TYPE     : USER STORY US3.003 : miamahin : NotStarted
+NAME     : Draw Arc
+PRIORITY : 3
+ESTIMATE : 3 hours    ACTUAL :
+AS A     : user
+I WANT   : To draw an arc shape by clicking and dragging on the canvas
+SO THAT  : I can easily create curved lines or semi-circular shapes in my drawings.
+STEPS    : 1) Select Arc mode
+           2) Click and drag to set the arc’s size and curve
+           3) Release the mouse to finalize and draw the arc on the canvas
+--------------------------------------------------------------------------
+TYPE     : BUG BUG3.004 : UTORID : NotStarted
 NAME     : Architecture behind Model is poor
 PRIORITY : 3
 ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
