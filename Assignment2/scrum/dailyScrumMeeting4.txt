@@ -93,9 +93,9 @@ Nov 1,2025
 	Obstacles I face: N/A.
 
 Nov 2,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Studied 256.
+	What I will do today: Sprint meeting.
+	Obstacles I face: N/A.
 
 Nov 3,2025
 	What I did yesterday:
