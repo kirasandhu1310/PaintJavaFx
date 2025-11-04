@@ -87,12 +87,12 @@ public class Rectangle extends Shape { // Used Kira's Implementation here
 
         if (MouseEvent.MOUSE_RELEASED.equals(mouseE.getEventType())) {
             this.setSecondCorner(point);
-            this.canvasModel.addShape(this); // self-add to model keeping the program modularity
+            this.canvasModel.addDrawables(this); // self-add to model keeping the program modularity
         }
     }
 
     @Override
-    public void drawShapes(GraphicsContext g2d) {
+    public void draw(GraphicsContext g2d) {
         g2d.setFill(Color.BLUE);
         g2d.fillRect(this.topLeft.x, this.topLeft.y, this.width, this.height);
     }

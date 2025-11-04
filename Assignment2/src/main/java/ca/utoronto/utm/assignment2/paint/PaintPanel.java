@@ -64,13 +64,13 @@ public class PaintPanel extends Canvas implements javafx.event.EventHandler<Mous
         g.fillRect(0, 0, this.getWidth(), this.getHeight());
 
         // Draw finalized shapes
-        for (Shape d : this.model.getShapes()) {
-            d.drawShapes(g);
+        for (Drawable d : this.model.getDrawables()) {
+            d.draw(g);
         }
 
         // Draw current preview on top (if there is a preview)
         if (current != null) {
-            current.drawShapes(g);
+            current.draw(g);
         }
     }
 

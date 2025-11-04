@@ -36,9 +36,9 @@ DESIGN PATTERNS USED
 	TODO!!! If you introduce a Design Pattern to solve a problem, 
 	discuss it below. Only add design patterns if they simplify and improve
 	the code. I see at least two that would greatly improve code. 
-		
+
 	Strategy:
-	Command: 
+	Command:
 	Singleton:
 	Composite:
 	Factory:

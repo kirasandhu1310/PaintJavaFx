@@ -36,12 +36,12 @@ public class Circle extends Shape {
         if (MouseEvent.MOUSE_RELEASED.equals(mouseE.getEventType())) {
             // Finalizing the circle
             this.setRadius(radius);
-            this.canvasModel.addShape(this);
+            this.canvasModel.addDrawables(this);
         }
     }
 
     @Override
-    public void drawShapes(GraphicsContext g2d) {
+    public void draw(GraphicsContext g2d) {
         // Fill a green circle as per reference style
         g2d.setFill(Color.GREEN);
         double diameter = 2 * radius;
