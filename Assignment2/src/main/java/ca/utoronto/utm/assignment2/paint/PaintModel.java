@@ -2,41 +2,45 @@ package ca.utoronto.utm.assignment2.paint;
 
 import java.util.ArrayList;
 import java.util.Observable;
-
+/**
+ * Model stores all drawable objects
+ *
+ * @author Mahin Mia & Allan Chen
+ */
 public class PaintModel extends Observable {
-    private final ArrayList<Shape> shapes = new ArrayList<>();
+    private final ArrayList<Drawable> drawables = new ArrayList<>();
 
-    public void addShape(Shape d) {
+    public void addDrawables(Drawable d) {
         if (d == null) return;
-        shapes.add(d);
+        drawables.add(d);
         fireChange();
     }
 
-    /** undo last add essentially removing the most recently added shape
+    /** undo last add essentially removing the most recently added drawables
      */
-    public Shape removeLast() {
-        if (shapes.isEmpty()) {
+    public Drawable removeLast() {
+        if (drawables.isEmpty()) {
             return null;
         }
-        Shape shape = shapes.removeLast();
+        Drawable drawable = drawables.remove(drawables.size()-1);
         fireChange();
-        return shape;
+        return drawable;
     }
 
-    /** Clear all shapes
+    /** Clear all drawables
      */
-    public void clearAllShapes() {
-        if (shapes.isEmpty()) {
+    public void clearAll() {
+        if (drawables.isEmpty()) {
             return;
         }
 
-        shapes.clear();
+        drawables.clear();
         fireChange();
     }
 
     /** returns the live list */
-    public ArrayList<Shape> getShapes() {
-        return shapes;
+    public ArrayList<Drawable> getDrawables() {
+        return drawables;
     }
 
     private void fireChange() {

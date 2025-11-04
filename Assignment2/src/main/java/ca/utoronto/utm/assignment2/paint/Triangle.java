@@ -28,13 +28,12 @@ public class Triangle extends Shape {
 
         // When mouse is released, finalize and add to model
         if (e.getEventType() == MouseEvent.MOUSE_RELEASED) {
-            canvasModel.addShape(this);
+            canvasModel.addDrawables(this);
         }
     }
 
     @Override
-    public void drawShapes(GraphicsContext g2d) {
-        System.out.println("Drawing triangle...");
+    public void draw(GraphicsContext g2d) {
         // Determine the base width using horizontal distance from apex to drag point
         double baseHalfWidth = Math.abs(dragPoint.x - apex.x);
         double baseY = dragPoint.y;

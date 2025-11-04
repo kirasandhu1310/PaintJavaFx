@@ -24,7 +24,7 @@ public class Square extends Rectangle{
 
     }
     @Override
-    public void drawShapes(GraphicsContext g2d) {
+    public void draw(GraphicsContext g2d) {
         g2d.setFill(Color.BLACK);
         g2d.fillRect(getTopLeft().x, getTopLeft().y, getWidth(), getHeight());
     }
@@ -34,7 +34,7 @@ public class Square extends Rectangle{
 
         if (MouseEvent.MOUSE_RELEASED.equals(mouseE.getEventType())) {
             this.setSecondCorner(point);
-            this.canvasModel.addShape(this); // self-add to model keeping the program modularity
+            this.canvasModel.addDrawables(this); // self-add to model keeping the program modularity
         }
     }
 }

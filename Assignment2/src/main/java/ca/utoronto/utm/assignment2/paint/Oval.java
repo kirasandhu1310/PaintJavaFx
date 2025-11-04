@@ -15,7 +15,7 @@ public class Oval extends Rectangle {
     }
     // Uses all of rectangle's methods expect drawShapes
     @Override
-    public void drawShapes(GraphicsContext g2d) {
+    public void draw(GraphicsContext g2d) {
         g2d.setFill(Color.YELLOW);
         g2d.fillOval(this.topLeft.x, this.topLeft.y, this.width, this.height);
     }

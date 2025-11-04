@@ -29,13 +29,13 @@ public class Squiggle extends Shape {
             stroke.add(point);
             if (!finalized) {
                 finalized = true;
-                canvasModel.addShape(this);
+                canvasModel.addDrawables(this);
             }
         }
     }
 
     @Override
-    public void drawShapes(GraphicsContext g2d) {
+    public void draw(GraphicsContext g2d) {
         g2d.setStroke(Color.RED);
         for (int i = 0; i < stroke.size() - 1; i++) {
             Point a = stroke.get(i), b = stroke.get(i + 1);

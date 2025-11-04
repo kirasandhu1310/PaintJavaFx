@@ -83,32 +83,33 @@ Oct 30,2025
 	Obstacles I face: realise oval is a rectangle so it extends it, need to change rectangle attributes to protected
 
 Oct 31,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: oval implementation
+	What I will do today: nothing
+	Obstacles I face: nothing
 
 Nov 1,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: nothing
+	What I will do today: sprint meeting
+	Obstacles I face: coming up with new US and dividing the work
 
 Nov 2,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: sprint meeting
+	What I will do today: plan out what to re-architecture. Model uses a list of shapes and isn't flexible,
+	use a drawable interface instead for all things not just shapes. The squiggle issue was fixed in a previous sprint.
+	Obstacles I face: understanding what the bug wants
 
 Nov 3,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: plan the re-architecture
+	What I will do today: study for another course
+	Obstacles I face: study for another course
 
 Nov 4,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: study for another course
+	What I will do today: implement drawable, re-factor model, edit parts of panel, shape, and its children. Add arc icon
+	Obstacles I face: broke everything, eventually fixed
 
 Nov 5,2025
-	What I did yesterday:
+	What I did yesterday: implement drawable, re-factor model, edit parts of panel, shape, and its children
 	What I will do today:
 	Obstacles I face:
 

@@ -3,12 +3,12 @@ package ca.utoronto.utm.assignment2.paint;
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.input.MouseEvent;
 
-/** Abstract class that contains the methods that every single shape must implement
+/** Base class for all shapes, now implements Drawables
  *
- * @author Mahin Mia
+ * @author Mahin Mia & Allan Chen
  */
-public abstract class Shape {
-    public static String [] shapes = { "Circle", "Rectangle", "Square", "Squiggle", "Polyline", "Oval", "Triangle"};
+public abstract class Shape implements Drawable {
+    public static String[] shapes = { "Circle", "Rectangle", "Square", "Squiggle", "Polyline", "Oval", "Triangle" };
     protected final PaintModel canvasModel;
 
     public Shape(PaintModel canvasModel) {
@@ -20,5 +20,5 @@ public abstract class Shape {
     public abstract void updateCanvas(MouseEvent e);
 
     // Will handle actually drawing the shape
-    public abstract void drawShapes(GraphicsContext context);
+    public abstract void draw(GraphicsContext context);
 }
