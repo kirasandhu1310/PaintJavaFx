@@ -34,7 +34,6 @@ public class Triangle extends Shape {
 
     @Override
     public void draw(GraphicsContext g2d) {
-        System.out.println("Drawing triangle...");
         // Determine the base width using horizontal distance from apex to drag point
         double baseHalfWidth = Math.abs(dragPoint.x - apex.x);
         double baseY = dragPoint.y;
