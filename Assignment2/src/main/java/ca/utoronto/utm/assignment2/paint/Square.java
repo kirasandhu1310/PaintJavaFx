@@ -5,8 +5,8 @@ import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.paint.Color;
 
 public class Square extends Rectangle{
-    public Square(Point firstCorner, Point secondCorner, PaintModel model) {
-        super(firstCorner, secondCorner, model);
+    public Square(Point firstCorner, Point secondCorner, PaintModel model, Color color) {
+        super(firstCorner, secondCorner, model, color);
     }
     /**
      * Overriding setSecondCorner so that the width is equal to the length
@@ -25,7 +25,7 @@ public class Square extends Rectangle{
     }
     @Override
     public void draw(GraphicsContext g2d) {
-        g2d.setFill(Color.BLACK);
+        g2d.setFill(color);
         g2d.fillRect(getTopLeft().x, getTopLeft().y, getWidth(), getHeight());
     }
     public void updateCanvas(MouseEvent mouseE) {

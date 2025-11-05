@@ -14,8 +14,8 @@ public class Rectangle extends Shape { // Used Kira's Implementation here
     protected Point firstCorner; // anchor on press
     protected Point secondCorner; // shows live on drag and final on release of mouse
 
-    public Rectangle(Point firstCorner, Point secondCorner, PaintModel model) {
-        super(model);
+    public Rectangle(Point firstCorner, Point secondCorner, PaintModel model, Color color) {
+        super(model, color);
         this.firstCorner = firstCorner;
         this.secondCorner = secondCorner;
         recomputeBoxFromCorners();
@@ -93,7 +93,7 @@ public class Rectangle extends Shape { // Used Kira's Implementation here
 
     @Override
     public void draw(GraphicsContext g2d) {
-        g2d.setFill(Color.BLUE);
+        g2d.setFill(color);
         g2d.fillRect(this.topLeft.x, this.topLeft.y, this.width, this.height);
     }
 }

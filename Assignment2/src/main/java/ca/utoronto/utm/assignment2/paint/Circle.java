@@ -8,8 +8,8 @@ public class Circle extends Shape {
     private Point centre;
     private double radius;
 
-    public Circle(Point centre, double radius, PaintModel model){
-        super(model);
+    public Circle(Point centre, double radius, PaintModel model, Color color) {
+        super(model, color);
         this.centre = centre;
         this.radius = radius;
     }
@@ -43,7 +43,7 @@ public class Circle extends Shape {
     @Override
     public void draw(GraphicsContext g2d) {
         // Fill a green circle as per reference style
-        g2d.setFill(Color.GREEN);
+        g2d.setFill(color);
         double diameter = 2 * radius;
         g2d.fillOval(centre.x - radius, centre.y - radius, diameter, diameter);
     }
