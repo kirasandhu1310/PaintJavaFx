@@ -1,3 +1,3 @@
 Pull Requests:
 BUG3.004 author:chenq235 puller:miamahin status:Completed
-US3.005 author:sandh610 puller:chenq235 status:In progress
+US3.005 author:sandh610 puller:chenq235 status:Completed
