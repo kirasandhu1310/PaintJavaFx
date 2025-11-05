@@ -1,6 +1,7 @@
 package ca.utoronto.utm.assignment2.paint;
 
 import javafx.scene.input.MouseEvent;
+import javafx.scene.paint.Color;
 
 /**
  * Creates and returns a new Shape object
@@ -19,14 +20,14 @@ public class FactoryOfShapes {
         }
 
         Point click = new Point(e.getX(), e.getY());
-
+        Color color = model.getCurrentColor();
         return switch (mode) {
-            case "Circle" -> new Circle(click, 0.0, model);
-            case "Rectangle" -> new Rectangle(click, click, model);
-            case "Square" -> new Square(click, click, model);
-            case "Squiggle" -> new Squiggle(click, model);
-            case "Oval" -> new Oval(click, click, model);
-            case "Triangle" -> new Triangle(click, model);
+            case "Circle" -> new Circle(click, 0.0, model, color);
+            case "Rectangle" -> new Rectangle(click, click, model, color);
+            case "Square" -> new Square(click, click, model, color);
+            case "Squiggle" -> new Squiggle(click, model, color);
+            case "Oval" -> new Oval(click, click, model, color);
+            case "Triangle" -> new Triangle(click, model, color);
             default -> null;
         };
     }

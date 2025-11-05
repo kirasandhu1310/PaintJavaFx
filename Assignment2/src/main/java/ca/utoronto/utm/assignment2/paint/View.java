@@ -10,6 +10,9 @@ import javafx.scene.control.MenuItem;
 import javafx.scene.control.SeparatorMenuItem;
 import javafx.scene.layout.BorderPane;
 import javafx.stage.Stage;
+import javafx.scene.control.*;
+import javafx.scene.layout.VBox;
+import javafx.scene.paint.Color;
 
 public class View implements EventHandler<ActionEvent> {
 
@@ -22,11 +25,18 @@ public class View implements EventHandler<ActionEvent> {
 
             this.paintPanel = new PaintPanel(this.paintModel);
             this.shapeChooserPanel = new ShapeChooserPanel(this);
-
+            // Create color picker and link it to the model
+            ColorPicker colorPicker = new ColorPicker(Color.BLACK);
+            colorPicker.setOnAction(e ->
+                    this.paintModel.setCurrentColor(colorPicker.getValue()));
             BorderPane root = new BorderPane();
             root.setTop(createMenuBar());
             root.setCenter(this.paintPanel);
             root.setLeft(this.shapeChooserPanel);
+            // Combine menu bar and color picker vertically
+            VBox topBar = new VBox();
+            topBar.getChildren().addAll(createMenuBar(), colorPicker);
+            root.setTop(topBar);
             Scene scene = new Scene(root);
             stage.setScene(scene);
             stage.setTitle("Paint");

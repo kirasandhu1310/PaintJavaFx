@@ -10,13 +10,13 @@ import javafx.scene.paint.Color;
 // Allan's Implementation of oval
 public class Oval extends Rectangle {
 
-    public Oval(Point firstCorner, Point secondCorner, PaintModel model) {
-        super(firstCorner, secondCorner, model);
+    public Oval(Point firstCorner, Point secondCorner, PaintModel model, Color color) {
+        super(firstCorner, secondCorner, model, color);
     }
     // Uses all of rectangle's methods expect drawShapes
     @Override
     public void draw(GraphicsContext g2d) {
-        g2d.setFill(Color.YELLOW);
+        g2d.setFill(color);
         g2d.fillOval(this.topLeft.x, this.topLeft.y, this.width, this.height);
     }
 }

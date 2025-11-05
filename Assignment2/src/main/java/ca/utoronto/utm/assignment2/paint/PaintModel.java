@@ -2,6 +2,7 @@ package ca.utoronto.utm.assignment2.paint;
 
 import java.util.ArrayList;
 import java.util.Observable;
+import javafx.scene.paint.Color;
 /**
  * Model stores all drawable objects
  *
@@ -9,7 +10,7 @@ import java.util.Observable;
  */
 public class PaintModel extends Observable {
     private final ArrayList<Drawable> drawables = new ArrayList<>();
-
+    private Color currentColor = Color.BLACK;
     public void addDrawables(Drawable d) {
         if (d == null) return;
         drawables.add(d);
@@ -47,4 +48,9 @@ public class PaintModel extends Observable {
         setChanged();
         notifyObservers();
     }
+
+    public void setCurrentColor(Color color) {this.currentColor = color;}
+
+    public Color getCurrentColor() {return currentColor;}
+
 }

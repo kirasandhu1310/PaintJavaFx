@@ -10,7 +10,7 @@ public class Squiggle extends Shape {
     private final ArrayList<Point> stroke = new ArrayList<>();
     private boolean finalized = false;
 
-    public Squiggle(Point start, PaintModel model) { super(model); stroke.add(start); }
+    public Squiggle(Point start, PaintModel model, Color color) { super(model, color); stroke.add(start); }
 
     public List<Point> getPoints() {
         return stroke;
@@ -36,7 +36,7 @@ public class Squiggle extends Shape {
 
     @Override
     public void draw(GraphicsContext g2d) {
-        g2d.setStroke(Color.RED);
+        g2d.setStroke(color);
         for (int i = 0; i < stroke.size() - 1; i++) {
             Point a = stroke.get(i), b = stroke.get(i + 1);
             g2d.strokeLine(a.x, a.y, b.x, b.y);

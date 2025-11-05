@@ -15,8 +15,8 @@ public class Triangle extends Shape {
     private Point dragPoint;    // Current mouse position during drag
     private PaintModel model;
 
-    public Triangle(Point apex, PaintModel canvasModel) {
-        super(canvasModel);
+    public Triangle(Point apex, PaintModel canvasModel, Color color) {
+        super(canvasModel, color);
         this.apex = apex;
         this.dragPoint = apex;
     }
@@ -47,8 +47,8 @@ public class Triangle extends Shape {
         double[] yPoints = {apex.y, baseY, baseY};
 
 // Set both fill and stroke colors
-        g2d.setFill(Color.HOTPINK);
-        g2d.setStroke(Color.HOTPINK);
+        g2d.setFill(color);
+        g2d.setStroke(color);
         g2d.setLineWidth(2);
 
         // Fill the inside first, then outline it for crisp edges

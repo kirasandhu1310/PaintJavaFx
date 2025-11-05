@@ -2,6 +2,7 @@ package ca.utoronto.utm.assignment2.paint;
 
 import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.input.MouseEvent;
+import javafx.scene.paint.Color;
 
 /** Base class for all shapes, now implements Drawables
  *
@@ -10,9 +11,11 @@ import javafx.scene.input.MouseEvent;
 public abstract class Shape implements Drawable {
     public static String[] shapes = { "Circle", "Rectangle", "Square", "Squiggle", "Polyline", "Oval", "Triangle" };
     protected final PaintModel canvasModel;
+    protected Color color;
 
-    public Shape(PaintModel canvasModel) {
+    public Shape(PaintModel canvasModel, Color color) {
         this.canvasModel = canvasModel;
+        this.color = color;
     }
 
     // Abstract methods that all the shapes will need to implement
