@@ -102,14 +102,14 @@ Nov 3,2025
 	Obstacles I face: Starting of classes and studying for my midterms
 
 Nov 4,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Write out three extra user stories to implement in sprint 3
+	What I will do today: Study for 256 midterm
+	Obstacles I face: Having to go to an appointment took away some studying time
 
 Nov 5,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Studied for 256 midterm
+	What I will do today: Work on US3.003
+	Obstacles I face: Studying for 256 midterm
 
 Nov 6,2025
 	What I did yesterday:

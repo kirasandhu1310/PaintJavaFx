@@ -99,7 +99,7 @@ STEPS    : 1) Click "Wipe Board" button or menu item (Developer Discretion)
            2) Then a Confirm dialog will pop up stating: "Clear all shapes?"
            3) Canvas becomes empty
 --------------------------------------------------------------------------
-TYPE     : USER STORY US3.003 : miamahin : NotStarted
+TYPE     : USER STORY US3.003 : miamahin : Started
 NAME     : Draw Arc
 PRIORITY : 3
 ESTIMATE : 3 hours    ACTUAL :
