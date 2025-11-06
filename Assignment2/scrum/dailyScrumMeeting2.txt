@@ -112,9 +112,9 @@ Nov 5,2025
 	Obstacles I face: Studying for 256 midterm
 
 Nov 6,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Completed US3.003 and US3.002
+	What I will do today: Complete Kira's pull request and complete lab assignment
+	Obstacles I face: Studying for 256 Midterm
 
 Nov 7,2025
 	What I did yesterday:
