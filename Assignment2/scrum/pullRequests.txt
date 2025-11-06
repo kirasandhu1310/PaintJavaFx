@@ -4,4 +4,4 @@ US3.005 author:sandh610 puller:chenq235 status:Completed
 US3.003 author:miamahin puller:chenq235 status:Completed
 US3.002 author:miamahin puller:sandh610 status:Completed
 US3.001 author:sandh610 puller:miamahin status:InProcess
-US3.007 author:kaushi95 puller:? status:waiting
+US3.007 author:kaushi95 puller:sandh610 status:InProcess
