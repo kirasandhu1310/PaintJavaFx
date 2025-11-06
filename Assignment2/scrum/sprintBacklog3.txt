@@ -88,10 +88,10 @@ STEPS    : 1) Select Polyline mode
            3) Double-click to finalize the polyline
            4) Pressing ESC on the keyboard cancels an in-progress polyline
 --------------------------------------------------------------------------
-TYPE     : USER STORY US3.002 : miamahin : Started
+TYPE     : USER STORY US3.002 : miamahin : Completed
 NAME     : Wipe Board/Clear Canvas
 PRIORITY : 3
-ESTIMATE : 2 hour    ACTUAL :
+ESTIMATE : 2 hour    ACTUAL : 1.5 hours
 AS A     : user
 I WANT   : A Clear action to remove all shapes from the canvas (with confirmation check before clearing)
 SO THAT  : I can quickly start a new drawing or clear mistakes without having to restart the program.
