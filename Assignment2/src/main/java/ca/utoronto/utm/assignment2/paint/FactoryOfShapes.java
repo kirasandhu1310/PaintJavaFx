@@ -28,6 +28,7 @@ public class FactoryOfShapes {
             case "Squiggle" -> new Squiggle(click, model, color);
             case "Oval" -> new Oval(click, click, model, color);
             case "Triangle" -> new Triangle(click, model, color);
+            case "Arc" -> new Arc(click, click, model, color);
             default -> null;
         };
     }
