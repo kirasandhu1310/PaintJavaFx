@@ -88,7 +88,7 @@ STEPS    : 1) Select Polyline mode
            3) Double-click to finalize the polyline
            4) Pressing ESC on the keyboard cancels an in-progress polyline
 --------------------------------------------------------------------------
-TYPE     : USER STORY US3.002 : miamahin : NotStarted
+TYPE     : USER STORY US3.002 : miamahin : Started
 NAME     : Wipe Board/Clear Canvas
 PRIORITY : 3
 ESTIMATE : 2 hour    ACTUAL :
@@ -99,10 +99,10 @@ STEPS    : 1) Click "Wipe Board" button or menu item (Developer Discretion)
            2) Then a Confirm dialog will pop up stating: "Clear all shapes?"
            3) Canvas becomes empty
 --------------------------------------------------------------------------
-TYPE     : USER STORY US3.003 : miamahin : Started
+TYPE     : USER STORY US3.003 : miamahin : Completed
 NAME     : Draw Arc
 PRIORITY : 3
-ESTIMATE : 3 hours    ACTUAL :
+ESTIMATE : 3 hours    ACTUAL : 2 hours
 AS A     : user
 I WANT   : To draw an arc shape by clicking and dragging on the canvas
 SO THAT  : I can easily create curved lines or semi-circular shapes in my drawings.

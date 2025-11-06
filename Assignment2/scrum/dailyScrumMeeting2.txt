@@ -108,7 +108,7 @@ Nov 4,2025
 
 Nov 5,2025
 	What I did yesterday: Studied for 256 midterm
-	What I will do today: Work on US3.003
+	What I will do today: Work on US3.003 and US3.002
 	Obstacles I face: Studying for 256 midterm
 
 Nov 6,2025
