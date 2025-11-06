@@ -49,6 +49,16 @@ public class PaintModel extends Observable {
         notifyObservers();
     }
 
+    private double currentThickness = 0.0;
+
+    public void setCurrentThickness(double thickness) {
+        this.currentThickness = thickness;
+    }
+
+    public double getCurrentThickness() {
+        return this.currentThickness;
+    }
+
     public void setCurrentColor(Color color) {this.currentColor = color;}
 
     public Color getCurrentColor() {return currentColor;}

@@ -2,3 +2,4 @@ Pull Requests:
 BUG3.004 author:chenq235 puller:miamahin status:Completed
 US3.005 author:sandh610 puller:chenq235 status:Completed
 US3.003 author:miamahin puller:chenq235 status:Completed
+US3.007-line-thickness author:kaushi95 puller:miamahin status: Completed

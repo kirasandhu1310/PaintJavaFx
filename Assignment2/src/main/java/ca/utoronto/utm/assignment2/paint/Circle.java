@@ -43,8 +43,9 @@ public class Circle extends Shape {
     @Override
     public void draw(GraphicsContext g2d) {
         // Fill a green circle as per reference style
-        g2d.setFill(color);
+        applyStyle(g2d);
         double diameter = 2 * radius;
+        g2d.strokeOval(centre.x - radius, centre.y - radius, diameter, diameter);
         g2d.fillOval(centre.x - radius, centre.y - radius, diameter, diameter);
     }
 }

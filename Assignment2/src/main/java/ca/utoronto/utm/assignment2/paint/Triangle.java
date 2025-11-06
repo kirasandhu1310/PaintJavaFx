@@ -34,24 +34,17 @@ public class Triangle extends Shape {
 
     @Override
     public void draw(GraphicsContext g2d) {
-        // Determine the base width using horizontal distance from apex to drag point
+        applyStyle(g2d);
+
         double baseHalfWidth = Math.abs(dragPoint.x - apex.x);
         double baseY = dragPoint.y;
 
-        // Compute the base corners (mirrored horizontally around apex)
         double leftBaseX = apex.x - baseHalfWidth;
         double rightBaseX = apex.x + baseHalfWidth;
 
-        // Arrays for polygon drawing
         double[] xPoints = {apex.x, leftBaseX, rightBaseX};
         double[] yPoints = {apex.y, baseY, baseY};
 
-// Set both fill and stroke colors
-        g2d.setFill(color);
-        g2d.setStroke(color);
-        g2d.setLineWidth(2);
-
-        // Fill the inside first, then outline it for crisp edges
         g2d.fillPolygon(xPoints, yPoints, 3);
         g2d.strokePolygon(xPoints, yPoints, 3);
     }

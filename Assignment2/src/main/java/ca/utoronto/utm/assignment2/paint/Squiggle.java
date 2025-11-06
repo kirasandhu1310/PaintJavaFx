@@ -36,7 +36,7 @@ public class Squiggle extends Shape {
 
     @Override
     public void draw(GraphicsContext g2d) {
-        g2d.setStroke(color);
+        applyStyle(g2d);
         for (int i = 0; i < stroke.size() - 1; i++) {
             Point a = stroke.get(i), b = stroke.get(i + 1);
             g2d.strokeLine(a.x, a.y, b.x, b.y);

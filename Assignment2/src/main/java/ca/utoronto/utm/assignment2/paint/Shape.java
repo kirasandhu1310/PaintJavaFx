@@ -12,12 +12,22 @@ public abstract class Shape implements Drawable {
     public static String[] shapes = { "Circle", "Rectangle", "Square", "Squiggle", "Polyline", "Oval", "Triangle", "Arc" };
     protected final PaintModel canvasModel;
     protected Color color;
+    protected double thickness;
 
     public Shape(PaintModel canvasModel, Color color) {
         this.canvasModel = canvasModel;
         this.color = color;
-    }
+        this.thickness = canvasModel.getCurrentThickness();
 
+    }
+    public void applyStyle(GraphicsContext context) {
+        context.setLineWidth(thickness);
+        context.setStroke(Color.BLACK);
+        context.setFill(color);
+        if (thickness == 0){
+            context.setStroke(Color.TRANSPARENT);
+        }
+    }
     // Abstract methods that all the shapes will need to implement
     // Update will handle drawing the shape on the canvas
     public abstract void updateCanvas(MouseEvent e);
