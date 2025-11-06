@@ -93,8 +93,10 @@ public class Rectangle extends Shape { // Used Kira's Implementation here
 
     @Override
     public void draw(GraphicsContext g2d) {
-        g2d.setFill(color);
+
+        applyStyle(g2d);
         g2d.fillRect(this.topLeft.x, this.topLeft.y, this.width, this.height);
+        g2d.strokeRect(this.topLeft.x, this.topLeft.y, this.width, this.height);
     }
 }
 

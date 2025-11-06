@@ -25,8 +25,10 @@ public class Square extends Rectangle{
     }
     @Override
     public void draw(GraphicsContext g2d) {
-        g2d.setFill(color);
+
+        applyStyle(g2d); // applies color + per-shape thickness
         g2d.fillRect(getTopLeft().x, getTopLeft().y, getWidth(), getHeight());
+        g2d.strokeRect(getTopLeft().x, getTopLeft().y, getWidth(), getHeight());
     }
     public void updateCanvas(MouseEvent mouseE) {
         Point point = new Point(mouseE.getX(), mouseE.getY());
