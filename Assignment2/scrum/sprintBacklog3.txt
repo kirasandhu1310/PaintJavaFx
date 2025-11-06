@@ -74,19 +74,21 @@ I WANT   : To be able to select the current line thickness, to be applied
            	rectangle as well as two thickly outlined rectangles and a thick squiggle
 SO THAT  :
 --------------------------------------------------------------------------
-TYPE     : USER STORY US3.001 : UTORID : NotStarted
+TYPE     : USER STORY US3.001 : sandh610 : Complete
 NAME     : Draw Polyline
 PRIORITY : 3
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ESTIMATE : 1.5 hrs   ACTUAL : 2.5 hrs
 AS A     : user
-I WANT   : To click multiple points to create a polyline.
-           each polyline segment that I click to create is a straight line segment
-SO THAT  : I can draw polylines
+I WANT   : To click and drag from a starting point to an endpoint
+           to create a straight line segment, shown with small vertex markers.
+           While moving the mouse, I should see a preview of the line that
+           will be drawn.
+SO THAT  : I can draw a connected straight line segment interactively.
 STEPS    : 1) Select Polyline mode
-           2) Click to add points/vertices and will have temporary preview line from
-              last point to the current location of the cursor
-           3) Double-click to finalize the polyline
-           4) Pressing ESC on the keyboard cancels an in-progress polyline
+           2) Click to mark the starting point of the line
+           3) Move the mouse to preview the line
+           4) Release the mouse to draw and finalize the segment
+           5) The endpoints of the line are marked with small circles
 --------------------------------------------------------------------------
 TYPE     : USER STORY US3.002 : miamahin : NotStarted
 NAME     : Wipe Board/Clear Canvas

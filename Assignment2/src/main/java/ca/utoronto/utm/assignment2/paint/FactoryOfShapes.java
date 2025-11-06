@@ -26,6 +26,7 @@ public class FactoryOfShapes {
             case "Rectangle" -> new Rectangle(click, click, model, color);
             case "Square" -> new Square(click, click, model, color);
             case "Squiggle" -> new Squiggle(click, model, color);
+            case "Polyline" -> new Polyline(click, model, color);
             case "Oval" -> new Oval(click, click, model, color);
             case "Triangle" -> new Triangle(click, model, color);
             default -> null;
