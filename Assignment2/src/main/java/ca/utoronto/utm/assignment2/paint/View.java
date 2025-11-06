@@ -106,6 +106,11 @@ public class View implements EventHandler<ActionEvent> {
                 menuItem.setOnAction(this);
                 menu.getItems().add(menuItem);
 
+                menu.getItems().add(new SeparatorMenuItem());
+                menuItem = new MenuItem("Wipe Board");
+                menuItem.setOnAction(this);
+                menu.getItems().add(menuItem);
+
                 menuBar.getMenus().add(menu);
 
                 return menuBar;
@@ -117,7 +122,22 @@ public class View implements EventHandler<ActionEvent> {
                 System.out.println(((MenuItem) event.getSource()).getText());
                 String command = ((MenuItem) event.getSource()).getText();
                 System.out.println(command);
-                if (command.equals("Exit")) {
+
+                if (command.equals("Wipe Board")) {
+                    Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
+                    alert.setTitle("Confirm");
+                    alert.setHeaderText(null);
+                    alert.setContentText("Clear all shapes?");
+                    alert.getButtonTypes().setAll(ButtonType.OK, ButtonType.CANCEL);
+                    ButtonType result = alert.showAndWait().orElse(ButtonType.CANCEL);
+                    if (result == ButtonType.OK) {
+                        this.paintModel.clearAll();
+                    }
+                    return;
+                }
+
+
+            if (command.equals("Exit")) {
                         Platform.exit();
                 }
         }
