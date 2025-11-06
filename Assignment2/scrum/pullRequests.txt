@@ -2,5 +2,5 @@ Pull Requests:
 BUG3.004 author:chenq235 puller:miamahin status:Completed
 US3.005 author:sandh610 puller:chenq235 status:Completed
 US3.003 author:miamahin puller:chenq235 status:Completed
-US3.002 author:miamahin puller:sandh610 status: in-progress
+US3.002 author:miamahin puller:sandh610 status: Completed
 US3.001 author:sandh610 puller: ? status: Waiting
