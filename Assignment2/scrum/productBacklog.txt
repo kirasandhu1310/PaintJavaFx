@@ -39,10 +39,10 @@ I WANT   : To be able to select the current drawing color, to be applied
 SO THAT  : I can control the color of the shapes I draw.
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US?.006 : UTORID : NotStarted
+TYPE     : USER STORY US?.006 : kaushi95 : Completed
 NAME     : Fill style selector
 PRIORITY : 3
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ESTIMATE : 2 hours    ACTUAL : 2 hours
 AS A     : user
 I WANT   : To be able to select the current drawing style (filled or outline), to be ap
            to subsequent shapes. Example:
