@@ -59,6 +59,14 @@ public class PaintModel extends Observable {
         return this.currentThickness;
     }
 
+    private boolean isFilled = true;
+    public void setFilled(boolean filled) {
+        this.isFilled = filled;
+    }
+    public boolean isFilled() {
+        return this.isFilled;
+    }
+
     public void setCurrentColor(Color color) {this.currentColor = color;}
 
     public Color getCurrentColor() {return currentColor;}

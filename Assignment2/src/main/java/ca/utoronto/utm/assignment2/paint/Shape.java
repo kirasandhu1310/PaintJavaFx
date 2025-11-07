@@ -13,11 +13,13 @@ public abstract class Shape implements Drawable {
     protected final PaintModel canvasModel;
     protected Color color;
     protected double thickness;
+    protected boolean isFilled;
 
     public Shape(PaintModel canvasModel, Color color) {
         this.canvasModel = canvasModel;
         this.color = color;
         this.thickness = canvasModel.getCurrentThickness();
+        this.isFilled = canvasModel.isFilled();
 
     }
     public void applyStyle(GraphicsContext context) {
@@ -26,6 +28,12 @@ public abstract class Shape implements Drawable {
         context.setFill(color);
         if (thickness == 0){
             context.setStroke(Color.TRANSPARENT);
+        }
+        if (isFilled){
+            context.setFill(color);
+        }
+        else{
+            context.setFill(Color.TRANSPARENT);
         }
     }
     // Abstract methods that all the shapes will need to implement
