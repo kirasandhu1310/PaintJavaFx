@@ -98,24 +98,24 @@ Nov 2,2025
 	Obstacles I face: N/A.
 
 Nov 3,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Sprint meeting
+	What I will do today: Wait for refactoring.
+	Obstacles I face: N/A.
 
 Nov 4,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Studies 256.
+	What I will do today: US3.005.
+	Obstacles I face: POLYLINE IMPLEMENTATION.
 
 Nov 5,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: US3.005.
+	What I will do today: US3.001.
+	Obstacles I face: POLYLINE
 
 Nov 6,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: Finished US3.001.
+	What I will do today: Do pull request and sprint meeting.
+	Obstacles I face: STA256.
 
 Nov 7,2025
 	What I did yesterday:
