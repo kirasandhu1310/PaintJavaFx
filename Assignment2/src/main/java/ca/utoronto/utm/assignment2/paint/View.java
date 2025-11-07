@@ -20,6 +20,7 @@ public class View implements EventHandler<ActionEvent> {
         private PaintPanel paintPanel;
         private ShapeChooserPanel shapeChooserPanel;
         private ThicknessChooserPanel  thicknessPanel;
+        private FillStyleChooserPanel fillStylePanel;
 
         public View(PaintModel model, Stage stage) {
             this.paintModel = model;
@@ -27,6 +28,7 @@ public class View implements EventHandler<ActionEvent> {
             this.paintPanel = new PaintPanel(this.paintModel);
             this.shapeChooserPanel = new ShapeChooserPanel(this);
             this.thicknessPanel = new ThicknessChooserPanel(this);
+            this.fillStylePanel = new FillStyleChooserPanel(this);
             // Create color picker and link it to the model
             ColorPicker colorPicker = new ColorPicker(Color.BLACK);
             colorPicker.setOnAction(e ->
@@ -36,6 +38,8 @@ public class View implements EventHandler<ActionEvent> {
             root.setCenter(this.paintPanel);
             root.setLeft(this.shapeChooserPanel);
             root.setRight(this.thicknessPanel);
+
+            root.setBottom(this.fillStylePanel);
             // Combine menu bar and color picker vertically
             VBox topBar = new VBox();
             topBar.getChildren().addAll(createMenuBar(), colorPicker);
@@ -121,7 +125,9 @@ public class View implements EventHandler<ActionEvent> {
         public void setSelectedThickness(double thickness) {
             this.paintModel.setCurrentThickness(thickness);
         }
-
+        public void setFillStyle(boolean filled) {
+        this.paintModel.setFilled(filled);
+        }
 
         @Override
         public void handle(ActionEvent event) {
