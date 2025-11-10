@@ -110,28 +110,28 @@ Nov 4,2025
 
 Nov 5,2025
 	What I did yesterday: implement drawable, re-factor model, edit parts of panel, shape, and its children
-	What I will do today:
-	Obstacles I face:
+	What I will do today: nothing
+	Obstacles I face: nothing
 
 Nov 6,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: study for another course
+	What I will do today: study for another course
+	Obstacles I face: study for another course
 
 Nov 7,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: study for another course
+	What I will do today: study for another course
+	Obstacles I face: study for another course
 
 Nov 8,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: study for another course
+	What I will do today: study for another course
+	Obstacles I face: study for another course
 
 Nov 9,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: study for another course
+	What I will do today: sprint 4 meeting
+	Obstacles I face: deciding on what extra features to add
 
 Nov 10,2025
 	What I did yesterday:
