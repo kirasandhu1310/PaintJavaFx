@@ -18,7 +18,7 @@ STEPS    : 1) Select the "Color Randomizer" feature
            3) Continue drawing with the new randomized color
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US4.003 : UTORID : NotStarted
+TYPE     : USER STORY US4.003 : chenq235 : in progress
 NAME     : Eraser Tool
 PRIORITY : 3
 ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
@@ -70,7 +70,7 @@ STEPS    : 1) Select "Outline Color" option from the color palette or toolbar
            3) Observe that the outline color reflects the selected color
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG BUG4.001 : UTORID : NotStarted
+TYPE     : BUG BUG4.001 : chenq235 : in progress
 NAME     : Default Highlight on Program Start
 PRIORITY : 2
 ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
