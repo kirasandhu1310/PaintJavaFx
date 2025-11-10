@@ -5,3 +5,86 @@
 # Sprint 4 Nov 7-Nov 13, 2025
 # Sprint 4 Backlog UserStories go below
 
+--------------------------------------------------------------------------
+TYPE     : USER STORY US4.001 : UTORID : NotStarted
+NAME     : Color Randomizer
+PRIORITY : 3
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+AS A     : user
+I WANT   : To have a button or tool that randomizes the color of my brush
+SO THAT  : I can quickly switch between fun and unexpected colors while drawing
+STEPS    : 1) Select the "Color Randomizer" feature
+           2) Each time I click, a new random color is selected for the brush
+           3) Continue drawing with the new randomized color
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US4.003 : UTORID : NotStarted
+NAME     : Eraser Tool
+PRIORITY : 3
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+AS A     : user
+I WANT   : To use an eraser tool that removes parts of existing drawings
+SO THAT  : I can easily correct mistakes or remove unwanted parts of shapes
+STEPS    : 1) Select the "Eraser" mode
+           2) Click and drag on the canvas to erase existing drawn areas
+           3) Return to drawing mode to continue
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US4.004 : UTORID : NotStarted
+NAME     : Text Field Generation
+PRIORITY : 3
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+AS A     : user
+I WANT   : To click on the canvas and create a modifiable text field
+SO THAT  : I can add labels or descriptions directly on my drawing
+STEPS    : 1) Select "Text Tool" mode
+           2) Click anywhere on the canvas to create a text field
+           3) Type text into the field (limited to a predefined width/height)
+           4) Click outside to finalize the text placement
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US4.005 : UTORID : NotStarted
+NAME     : Undo and Redo Actions
+PRIORITY : 2
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+AS A     : user
+I WANT   : To undo or redo my most recent drawing actions (e.g., adding,
+           moving, resizing, or deleting shapes)
+SO THAT  : I can easily correct mistakes or restore accidentally undone work
+STEPS    : 1) Perform a drawing action (e.g., draw a shape)
+           2) Click the "Undo" button or press Ctrl+Z to revert the last change
+           3) Click the "Redo" button or press Ctrl+Y to reapply the reverted action
+           4) Undo and Redo buttons should enable/disable dynamically based on
+              whether there are actions to undo or redo
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US4.006 : UTORID : NotStarted
+NAME     : Change Outline Color
+PRIORITY : 3
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+AS A     : user
+I WANT   : To select and change the outline color of shapes
+SO THAT  : I can customize the appearance of shapes beyond fill color
+STEPS    : 1) Select "Outline Color" option from the color palette or toolbar
+           2) Draw or select a shape
+           3) Observe that the outline color reflects the selected color
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : BUG BUG4.001 : UTORID : NotStarted
+NAME     : Default Highlight on Program Start
+PRIORITY : 2
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ISSUE    : The program starts with an unexpected default highlight on a button or tool,
+           even before the user has made any selection. This causes confusion about
+           which tool is currently active.
+--------------------------------------------------------------------------
+TYPE     : BUG BUG4.002 : UTORID : NotStarted
+NAME     : Canvas Resizes with Display/GUI Window
+PRIORITY : 3
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ISSUE    : When the application window is resized, the drawing canvas changes size
+           dynamically, resulting in distortion or clearing of drawn shapes. The
+           canvas should retain its proportions and preserve drawn content when the
+           GUI dimensions change.
+--------------------------------------------------------------------------
+

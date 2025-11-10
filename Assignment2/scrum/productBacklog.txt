@@ -16,115 +16,6 @@
 # as appropriate.
 
 --------------------------------------------------------------------------
-TYPE     : USER STORY US3.005 : sandh610 : Complete
-NAME     : Color selector
-PRIORITY : 3
-ESTIMATE : 1 hour    ACTUAL : 1 hour
-AS A     : user
-I WANT   : To be able to select the current drawing color, to be applied
-           to subsequent shapes. Example:
-           		selects color red
-           		mode circle
-           		draw a circle
-           		draw a circle
-           		mode rectangle
-           		draw a rectangle
-           		select color green
-           		draw a rectangle
-           		draw a rectangle
-           		select mode squiggle
-           		draw a squiggle
-           	results in two red circles and a red rectangle as well as
-           	two green rectangles and a green squiggle
-SO THAT  : I can control the color of the shapes I draw.
---------------------------------------------------------------------------
---------------------------------------------------------------------------
-TYPE     : USER STORY US?.006 : kaushi95 : Completed
-NAME     : Fill style selector
-PRIORITY : 3
-ESTIMATE : 2 hours    ACTUAL : 2 hours
-AS A     : user
-I WANT   : To be able to select the current drawing style (filled or outline), to be ap
-           to subsequent shapes. Example:
-           		selects fill style solid
-           		mode circle
-           		draw a circle
-           		draw a circle
-           		mode rectangle
-           		draw a rectangle
-           		select fill style outline
-           		draw a rectangle
-           		draw a rectangle
-           		select mode squiggle
-           		draw a squiggle
-           	results in two solid circles and a solid rectangle as well as
-           	two outlined rectangles and a squiggle
-SO THAT  :
---------------------------------------------------------------------------
---------------------------------------------------------------------------
-TYPE     : USER STORY US?.007 : kaushi95 : Completed
-NAME     : Line thickness selector
-PRIORITY : 3
-ESTIMATE : 3 hours    ACTUAL 3 hours:
-AS A     : user
-I WANT   : To be able to select the current line thickness, to be applied
-           to subsequent shapes. Example:
-           		select fill style outline
-           		selects line thickness 1
-           		mode circle
-           		draw a circle
-           		draw a circle
-           		mode rectangle
-           		draw a rectangle
-           		select line thickness 9
-           		draw a rectangle
-           		draw a rectangle
-           		select mode squiggle
-           		draw a squiggle
-           	results in two thinly outlined circles and a thinly outlined
-           	rectangle as well as two thickly outlined rectangles and a thick squiggle
-SO THAT  :
---------------------------------------------------------------------------
---------------------------------------------------------------------------
-TYPE     : USER STORY US3.001 : sandh610 : Complete
-NAME     : Draw Polyline
-PRIORITY : 3
-ESTIMATE : 1.5 hrs   ACTUAL : 2.5 hrs
-AS A     : user
-I WANT   : To click and drag from a starting point to an endpoint
-           to create a straight line segment, shown with small vertex markers.
-           While moving the mouse, I should see a preview of the line that
-           will be drawn.
-SO THAT  : I can draw a connected straight line segment interactively.
-STEPS    : 1) Select Polyline mode
-           2) Click to mark the starting point of the line
-           3) Move the mouse to preview the line
-           4) Release the mouse to draw and finalize the segment
-           5) The endpoints of the line are marked with small circles
---------------------------------------------------------------------------
-TYPE     : USER STORY US3.002 : miamahin : Completed
-NAME     : Wipe Board/Clear Canvas
-PRIORITY : 3
-ESTIMATE : 2 hour    ACTUAL : 1.5 hours
-AS A     : user
-I WANT   : A Clear action to remove all shapes from the canvas (with confirmation check before clearing)
-SO THAT  : I can quickly start a new drawing or clear mistakes without having to restart the program.
-STEPS    : 1) Click "Wipe Board" button or menu item (Developer Discretion)
-           2) Then a Confirm dialog will pop up stating: "Clear all shapes?"
-           3) Canvas becomes empty
---------------------------------------------------------------------------
-TYPE     : USER STORY US3.003 : miamahin : Completed
-NAME     : Draw Arc
-PRIORITY : 3
-ESTIMATE : 3 hours    ACTUAL : 2 hours
-AS A     : user
-I WANT   : To draw an arc shape by clicking and dragging on the canvas
-SO THAT  : I can easily create curved lines or semi-circular shapes in my drawings.
-STEPS    : 1) Select Arc mode
-           2) Click and drag to set the arc’s size and curve
-           3) Release the mouse to finalize and draw the arc on the canvas
---------------------------------------------------------------------------
---------------------------------------------------------------------------
 TYPE     : BUG BUG3.004 : UTORID : NotStarted
 NAME     : Architecture behind Model is poor
 PRIORITY : 3
@@ -136,6 +27,89 @@ ISSUE    : Having a list of different types of drawable things in the
            Consider some design patterns, or change of responsibility
            here.
 --------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US4.001 : UTORID : NotStarted
+NAME     : Color Randomizer
+PRIORITY : 3
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+AS A     : user
+I WANT   : To have a button or tool that randomizes the color of my brush
+SO THAT  : I can quickly switch between fun and unexpected colors while drawing
+STEPS    : 1) Select the "Color Randomizer" feature
+           2) Each time I click, a new random color is selected for the brush
+           3) Continue drawing with the new randomized color
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US4.003 : UTORID : NotStarted
+NAME     : Eraser Tool
+PRIORITY : 3
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+AS A     : user
+I WANT   : To use an eraser tool that removes parts of existing drawings
+SO THAT  : I can easily correct mistakes or remove unwanted parts of shapes
+STEPS    : 1) Select the "Eraser" mode
+           2) Click and drag on the canvas to erase existing drawn areas
+           3) Return to drawing mode to continue
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US4.004 : UTORID : NotStarted
+NAME     : Text Field Generation
+PRIORITY : 3
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+AS A     : user
+I WANT   : To click on the canvas and create a modifiable text field
+SO THAT  : I can add labels or descriptions directly on my drawing
+STEPS    : 1) Select "Text Tool" mode
+           2) Click anywhere on the canvas to create a text field
+           3) Type text into the field (limited to a predefined width/height)
+           4) Click outside to finalize the text placement
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US4.005 : UTORID : NotStarted
+NAME     : Undo and Redo Actions
+PRIORITY : 2
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+AS A     : user
+I WANT   : To undo or redo my most recent drawing actions (e.g., adding,
+           moving, resizing, or deleting shapes)
+SO THAT  : I can easily correct mistakes or restore accidentally undone work
+STEPS    : 1) Perform a drawing action (e.g., draw a shape)
+           2) Click the "Undo" button or press Ctrl+Z to revert the last change
+           3) Click the "Redo" button or press Ctrl+Y to reapply the reverted action
+           4) Undo and Redo buttons should enable/disable dynamically based on
+              whether there are actions to undo or redo
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US4.006 : UTORID : NotStarted
+NAME     : Change Outline Color
+PRIORITY : 3
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+AS A     : user
+I WANT   : To select and change the outline color of shapes
+SO THAT  : I can customize the appearance of shapes beyond fill color
+STEPS    : 1) Select "Outline Color" option from the color palette or toolbar
+           2) Draw or select a shape
+           3) Observe that the outline color reflects the selected color
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : BUG BUG4.001 : UTORID : NotStarted
+NAME     : Default Highlight on Program Start
+PRIORITY : 2
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ISSUE    : The program starts with an unexpected default highlight on a button or tool,
+           even before the user has made any selection. This causes confusion about
+           which tool is currently active.
+--------------------------------------------------------------------------
+TYPE     : BUG BUG4.002 : UTORID : NotStarted
+NAME     : Canvas Resizes with Display/GUI Window
+PRIORITY : 3
+ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ISSUE    : When the application window is resized, the drawing canvas changes size
+           dynamically, resulting in distortion or clearing of drawn shapes. The
+           canvas should retain its proportions and preserve drawn content when the
+           GUI dimensions change.
+--------------------------------------------------------------------------
+
 
 
 # COMPLETED USER STORIES/BUGS BELOW ###########################################
@@ -259,6 +233,115 @@ ISSUE    : Code is not modular and is difficult to expand. Need a better
            the drawing events. Consider some design patterns here.
            Refactor ShapeChooserPanel and PaintPanel to get rid of the
            'if' blocks in the PaintPanel mouse event code.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US3.005 : sandh610 : Complete
+NAME     : Color selector
+PRIORITY : 3
+ESTIMATE : 1 hour    ACTUAL : 1 hour
+AS A     : user
+I WANT   : To be able to select the current drawing color, to be applied
+           to subsequent shapes. Example:
+           		selects color red
+           		mode circle
+           		draw a circle
+           		draw a circle
+           		mode rectangle
+           		draw a rectangle
+           		select color green
+           		draw a rectangle
+           		draw a rectangle
+           		select mode squiggle
+           		draw a squiggle
+           	results in two red circles and a red rectangle as well as
+           	two green rectangles and a green squiggle
+SO THAT  : I can control the color of the shapes I draw.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US3.006 : kaushi95 : Completed
+NAME     : Fill style selector
+PRIORITY : 3
+ESTIMATE : 2 hours    ACTUAL : 2 hours
+AS A     : user
+I WANT   : To be able to select the current drawing style (filled or outline), to be ap
+           to subsequent shapes. Example:
+           		selects fill style solid
+           		mode circle
+           		draw a circle
+           		draw a circle
+           		mode rectangle
+           		draw a rectangle
+           		select fill style outline
+           		draw a rectangle
+           		draw a rectangle
+           		select mode squiggle
+           		draw a squiggle
+           	results in two solid circles and a solid rectangle as well as
+           	two outlined rectangles and a squiggle
+SO THAT  :
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US3.007 : kaushi95 : Completed
+NAME     : Line thickness selector
+PRIORITY : 3
+ESTIMATE : 3 hours    ACTUAL 3 hours:
+AS A     : user
+I WANT   : To be able to select the current line thickness, to be applied
+           to subsequent shapes. Example:
+           		select fill style outline
+           		selects line thickness 1
+           		mode circle
+           		draw a circle
+           		draw a circle
+           		mode rectangle
+           		draw a rectangle
+           		select line thickness 9
+           		draw a rectangle
+           		draw a rectangle
+           		select mode squiggle
+           		draw a squiggle
+           	results in two thinly outlined circles and a thinly outlined
+           	rectangle as well as two thickly outlined rectangles and a thick squiggle
+SO THAT  :
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+TYPE     : USER STORY US3.001 : sandh610 : Complete
+NAME     : Draw Polyline
+PRIORITY : 3
+ESTIMATE : 1.5 hrs   ACTUAL : 2.5 hrs
+AS A     : user
+I WANT   : To click and drag from a starting point to an endpoint
+           to create a straight line segment, shown with small vertex markers.
+           While moving the mouse, I should see a preview of the line that
+           will be drawn.
+SO THAT  : I can draw a connected straight line segment interactively.
+STEPS    : 1) Select Polyline mode
+           2) Click to mark the starting point of the line
+           3) Move the mouse to preview the line
+           4) Release the mouse to draw and finalize the segment
+           5) The endpoints of the line are marked with small circles
+--------------------------------------------------------------------------
+TYPE     : USER STORY US3.002 : miamahin : Completed
+NAME     : Wipe Board/Clear Canvas
+PRIORITY : 3
+ESTIMATE : 2 hour    ACTUAL : 1.5 hours
+AS A     : user
+I WANT   : A Clear action to remove all shapes from the canvas (with confirmation check before clearing)
+SO THAT  : I can quickly start a new drawing or clear mistakes without having to restart the program.
+STEPS    : 1) Click "Wipe Board" button or menu item (Developer Discretion)
+           2) Then a Confirm dialog will pop up stating: "Clear all shapes?"
+           3) Canvas becomes empty
+--------------------------------------------------------------------------
+TYPE     : USER STORY US3.003 : miamahin : Completed
+NAME     : Draw Arc
+PRIORITY : 3
+ESTIMATE : 3 hours    ACTUAL : 2 hours
+AS A     : user
+I WANT   : To draw an arc shape by clicking and dragging on the canvas
+SO THAT  : I can easily create curved lines or semi-circular shapes in my drawings.
+STEPS    : 1) Select Arc mode
+           2) Click and drag to set the arc’s size and curve
+           3) Release the mouse to finalize and draw the arc on the canvas
 --------------------------------------------------------------------------
 # OMITTED USER STORIES/BUGS BELOW   ###########################################
 
