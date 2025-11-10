@@ -3,6 +3,8 @@ package ca.utoronto.utm.assignment2.paint;
 import java.util.ArrayList;
 import java.util.Observable;
 import javafx.scene.paint.Color;
+import java.util.List;
+import java.util.Stack;
 /**
  * Model stores all drawable objects
  *
@@ -11,11 +13,16 @@ import javafx.scene.paint.Color;
 public class PaintModel extends Observable {
     private final ArrayList<Drawable> drawables = new ArrayList<>();
     private Color currentColor = Color.BLACK;
+    private Stack<Drawable> undoStack = new Stack<>();
+    private Stack<Drawable> redoStack = new Stack<>();
     public void addDrawables(Drawable d) {
         if (d == null) return;
         drawables.add(d);
+        undoStack.push(d);
+        redoStack.clear();
         fireChange();
     }
+
 
     /** undo last add essentially removing the most recently added drawables
      */
@@ -28,6 +35,23 @@ public class PaintModel extends Observable {
         return drawable;
     }
 
+    public void undo() {
+        if (!undoStack.isEmpty()) {
+            Drawable last = undoStack.pop();
+            drawables.remove(last);
+            redoStack.push(last);
+            fireChange();
+        }
+    }
+    public void redo() {
+        if (!redoStack.isEmpty()) {
+            Drawable shape = redoStack.pop();
+            drawables.add(shape);
+            undoStack.push(shape);
+            fireChange();
+        }
+    }
+
     /** Clear all drawables
      */
     public void clearAll() {
@@ -36,6 +60,8 @@ public class PaintModel extends Observable {
         }
 
         drawables.clear();
+        undoStack.clear();
+        redoStack.clear();
         fireChange();
     }
 

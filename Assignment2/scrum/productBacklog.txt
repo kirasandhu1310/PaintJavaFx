@@ -65,17 +65,17 @@ STEPS    : 1) Select "Text Tool" mode
            4) Click outside to finalize the text placement
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US4.005 : UTORID : NotStarted
+TYPE     : USER STORY US4.005 : sandh610 : Complete
 NAME     : Undo and Redo Actions
 PRIORITY : 2
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ESTIMATE : 2 hrs    ACTUAL : 0.5 hrs
 AS A     : user
 I WANT   : To undo or redo my most recent drawing actions (e.g., adding,
            moving, resizing, or deleting shapes)
 SO THAT  : I can easily correct mistakes or restore accidentally undone work
 STEPS    : 1) Perform a drawing action (e.g., draw a shape)
-           2) Click the "Undo" button or press Ctrl+Z to revert the last change
-           3) Click the "Redo" button or press Ctrl+Y to reapply the reverted action
+           2) Click the "Undo" button to revert the last change
+           3) Click the "Redo" button to reapply the reverted action
            4) Undo and Redo buttons should enable/disable dynamically based on
               whether there are actions to undo or redo
 --------------------------------------------------------------------------
