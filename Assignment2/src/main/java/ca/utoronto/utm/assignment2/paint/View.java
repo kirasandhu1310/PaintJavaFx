@@ -152,6 +152,14 @@ public class View implements EventHandler<ActionEvent> {
             if (command.equals("Exit")) {
                         Platform.exit();
                 }
+            if (command.equals("Undo")){
+                paintModel.undo();
+                return;
+            }
+            if (command.equals("Redo")){
+                paintModel.redo();
+                return;
+            }
         }
 
 }
