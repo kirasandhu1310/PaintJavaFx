@@ -9,3 +9,4 @@ US3.006 author:kaushi95 puller:sandh610 status:Completed
 
 US4.005 author:sandh610 puller:kaushi95 status:Completed
 US4.003 author:chenq235 puller:kaushi95gi status: Completed
+BUG4.001 author:chenq235 puller:? status:requested
