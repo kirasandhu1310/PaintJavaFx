@@ -40,10 +40,10 @@ STEPS    : 1) Select the "Color Randomizer" feature
            3) Continue drawing with the new randomized color
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : USER STORY US4.003 : chenq235 : in progress
+TYPE     : USER STORY US4.003 : chenq235 : completed
 NAME     : Eraser Tool
 PRIORITY : 3
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ESTIMATE : 2 hours    ACTUAL : 1 hour
 AS A     : user
 I WANT   : To use an eraser tool that removes parts of existing drawings
 SO THAT  : I can easily correct mistakes or remove unwanted parts of shapes

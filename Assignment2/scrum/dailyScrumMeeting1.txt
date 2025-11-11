@@ -134,14 +134,14 @@ Nov 9,2025
 	Obstacles I face: deciding on what extra features to add
 
 Nov 10,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: sprint 4 meeting
+	What I will do today: plan eraser, should be like a squiggle but always the same color
+	Obstacles I face: nothing
 
 Nov 11,2025
-	What I did yesterday:
-	What I will do today:
-	Obstacles I face:
+	What I did yesterday: plan eraser
+	What I will do today: finish eraser, and hopefully finish bug4.001 as well
+	Obstacles I face: nothing
 
 Nov 12,2025
 	What I did yesterday:
