@@ -9,7 +9,7 @@ import javafx.scene.paint.Color;
  * @author Mahin Mia & Allan Chen
  */
 public abstract class Shape implements Drawable {
-    public static String[] shapes = { "Circle", "Rectangle", "Square", "Squiggle", "Polyline", "Oval", "Triangle", "Arc" };
+    public static String[] shapes = { "Circle", "Rectangle", "Square", "Squiggle", "Polyline", "Oval", "Triangle", "Arc", "Eraser"};
     protected final PaintModel canvasModel;
     protected Color color;
     protected double thickness;

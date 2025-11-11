@@ -30,6 +30,7 @@ public class FactoryOfShapes {
             case "Oval" -> new Oval(click, click, model, color);
             case "Triangle" -> new Triangle(click, model, color);
             case "Arc" -> new Arc(click, click, model, color);
+            case "Eraser" -> new Eraser(click, model, color);
             default -> null;
         };
     }
