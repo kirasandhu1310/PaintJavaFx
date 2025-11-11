@@ -11,11 +11,10 @@ import javafx.scene.image.ImageView;
  *
  * @author Mahin Mia
  */
-
 public class ModeShapeSelector extends Button {
     public ModeShapeSelector(String imageLabel, EventHandler<ActionEvent> command) {
         super(imageLabel);
-
+        this.setFocusTraversable(false); // javafx autofocuses first button, outlining it, this removes it
         // Used Allans implementation here
         Image icon = new Image(getClass().getResource("/icons/" + imageLabel + ".png").toExternalForm());
         // It takes the image taken from the path and converts it to a node

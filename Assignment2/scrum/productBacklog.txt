@@ -92,10 +92,10 @@ STEPS    : 1) Select "Outline Color" option from the color palette or toolbar
            3) Observe that the outline color reflects the selected color
 --------------------------------------------------------------------------
 --------------------------------------------------------------------------
-TYPE     : BUG BUG4.001 : chenq235 : in progress
+TYPE     : BUG BUG4.001 : chenq235 : completed
 NAME     : Default Highlight on Program Start
 PRIORITY : 2
-ESTIMATE : (1 hour, 2 hours, 4 hours, 1 day, 2 days, 4 days)    ACTUAL :
+ESTIMATE : 30 mins    ACTUAL : 10 mins
 ISSUE    : The program starts with an unexpected default highlight on a button or tool,
            even before the user has made any selection. This causes confusion about
            which tool is currently active.

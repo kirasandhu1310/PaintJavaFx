@@ -141,7 +141,7 @@ Nov 10,2025
 Nov 11,2025
 	What I did yesterday: plan eraser
 	What I will do today: finish eraser, and hopefully finish bug4.001 as well
-	Obstacles I face: nothing
+	Obstacles I face: Didn't know javafx autofocuses on first button, thought it was our own bug
 
 Nov 12,2025
 	What I did yesterday:
